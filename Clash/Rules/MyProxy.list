@@ -4,6 +4,11 @@
 #MyList
 DOMAIN-SUFFIX,yootor.com
 
+#HongKong CSL
+DOMAIN-SUFFIX,sdeweb.hkcsl.com
+DOMAIN-SUFFIX,tags.tiqcdn.com
+DOMAIN-SUFFIX,prepaid.hkcsl.com
+
 #Hardware
 DOMAIN-KEYWORD,murata
 DOMAIN-SUFFIX,tdk.com
