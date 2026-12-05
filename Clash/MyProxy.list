@@ -2,10 +2,10 @@
 DOMAIN-SUFFIX,yootor.com
 
 #HongKong CSL
-DOMAIN-SUFFIX,sdeweb.hkcsl.com
+DOMAIN-SUFFIX,hkcsl.com
 #tiqcdn 默认在BANAD
 DOMAIN-SUFFIX,tags.tiqcdn.com
-DOMAIN-SUFFIX,prepaid.hkcsl.com
+DOMAIN-SUFFIX,hkt.com
 
 #Hardware
 DOMAIN-KEYWORD,murata
