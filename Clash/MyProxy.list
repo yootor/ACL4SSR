@@ -3,9 +3,10 @@ DOMAIN-SUFFIX,yootor.com
 
 #HongKong CSL
 DOMAIN-SUFFIX,hkcsl.com
+DOMAIN-SUFFIX,clubsim.com.hk
+DOMAIN-SUFFIX,hkt.com
 #tiqcdn 默认在BANAD
 DOMAIN-SUFFIX,tags.tiqcdn.com
-DOMAIN-SUFFIX,hkt.com
 
 #Hardware
 DOMAIN-KEYWORD,murata

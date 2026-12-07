@@ -1,14 +1,15 @@
 #去重后的规则, 来源: https://github.com/ACL4SSR/ACL4SSR
-# 生成时间: 2026-11-23 14:16:55
+# 生成时间: 2026-12-07 09:29:12
 
 #MyList
 DOMAIN-SUFFIX,yootor.com
 
 #HongKong CSL
 DOMAIN-SUFFIX,hkcsl.com
+DOMAIN-SUFFIX,clubsim.com.hk
+DOMAIN-SUFFIX,hkt.com
 #tiqcdn 默认在BANAD
 DOMAIN-SUFFIX,tags.tiqcdn.com
-DOMAIN-SUFFIX,hkt.com
 
 #Hardware
 DOMAIN-KEYWORD,murata

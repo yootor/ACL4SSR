@@ -1,5 +1,5 @@
-# MOSDNS 规则生成时间: 2026-11-23 14:16:55
-# 有效规则统计 - Keyword: 34, Domain: 90711, Full: 88, IP-CIDR: 137
+# MOSDNS 规则生成时间: 2026-12-07 09:29:13
+# 有效规则统计 - Keyword: 34, Domain: 90710, Full: 88, IP-CIDR: 137
 
 # 关键字规则
 keyword:admarvel
