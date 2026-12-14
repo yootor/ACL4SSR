@@ -13,6 +13,15 @@ DOMAIN-KEYWORD,murata
 DOMAIN-SUFFIX,tdk.com
 DOMAIN-SUFFIX,deepl.com
 
+#DNS 海外规则
+DOMAIN-SUFFIX,dns.google
+IP-CIDR,8.8.4.4/32,no-resolve
+IP-CIDR,1.1.1.1/32,no-resolve
+IP-CIDR,1.0.0.1/32,no-resolve
+DOMAIN-SUFFIX,cloudflare-dns.com
+DOMAIN-SUFFIX,dns.cloudflare.com
+DOMAIN-SUFFIX,cloudflare-gateway.com
+
 #Apple Music
 DOMAIN-SUFFIX,blobstore.apple.com
 DOMAIN,downloaddispatch.itunes.apple.com

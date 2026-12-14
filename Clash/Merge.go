@@ -409,7 +409,6 @@ func main() {
 	singleProcessFiles := []string{
 		"./MyCN.list",
 		"./MyProxy.list",
-		"./ProxyDNS.list",
 		"./AI.list",
 		"./Google.list",
 		"./ProxyMedia.list",
