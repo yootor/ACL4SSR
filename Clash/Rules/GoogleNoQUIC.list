@@ -1,7 +1,6 @@
 # NoQUIC (禁用 UDP 443) 规则集
 # 源文件: ./Google.list
-# 生成时间: 2026-12-16 14:29:43
-# 说明: 源规则不变；关键字规则直接保留转换且不吞噬其他规则；仅注释完全重复、后缀层级冗余与IP网段冗余
+# 生成时间: 2026-12-16 15:44:01
 
 # YouTube
 AND,((NETWORK,UDP),(DST-PORT,443),(DOMAIN-KEYWORD,youtube))

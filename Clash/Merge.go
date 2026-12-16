@@ -156,11 +156,86 @@ func isAbsorbedByPrefix(cidr string, pool []netip.Prefix) (bool, string) {
 }
 
 // =====================================================================
-// 1. 策略文件去重 (严格单文件处理，源规则不变，冗余项仅注释)
+// 通用 MRS 编译辅助函数 (自动拆分 Domain 与 IP-CIDR)
+// - 存在域名规则 -> 输出 <baseName>.mrs
+// - 存在 IP 规则  -> 额外输出 <baseName>_IP.mrs
 // =====================================================================
-func processSingleFiles(inputFiles []string, outputDir string) error {
-	os.MkdirAll(outputDir, 0755)
-	fmt.Println("▶️ [阶段 1/4] 正在执行文件单文件去重...")
+func writeMrsFile(outPath string, payloads []string, behavior constant.RuleBehavior) error {
+	outFile, err := os.Create(outPath)
+	if err != nil {
+		return err
+	}
+	defer outFile.Close()
+
+	return func() (err error) {
+		defer func() {
+			if r := recover(); r != nil {
+				err = fmt.Errorf("%v", r)
+			}
+		}()
+		return ruleProvider.ConvertToMrs([]byte(strings.Join(payloads, "\n")), behavior, constant.TextRule, outFile)
+	}()
+}
+
+func compileMrsFromRules(baseName string, activeRules []RuleLine, mrsDir string) {
+	os.MkdirAll(mrsDir, 0755)
+
+	var domainPayloads []string
+	domainSet := make(map[string]bool)
+
+	var ipPayloads []string
+	ipSet := make(map[string]bool)
+
+	for _, rl := range activeRules {
+		switch rl.RuleType {
+		case "DOMAIN", "DOMAIN-SUFFIX":
+			p := rl.Value
+			if rl.RuleType == "DOMAIN-SUFFIX" {
+				p = "+." + strings.TrimPrefix(p, ".")
+			}
+			if !domainSet[p] {
+				domainSet[p] = true
+				domainPayloads = append(domainPayloads, p)
+			}
+		case "IP-CIDR", "IP-CIDR6":
+			if parsed, err := netip.ParsePrefix(rl.Value); err == nil {
+				cidr := parsed.Masked().String()
+				if !ipSet[cidr] {
+					ipSet[cidr] = true
+					ipPayloads = append(ipPayloads, cidr)
+				}
+			}
+		}
+	}
+
+	if len(domainPayloads) > 0 {
+		targetName := baseName + ".mrs"
+		outPath := filepath.Join(mrsDir, targetName)
+		if err := writeMrsFile(outPath, domainPayloads, constant.Domain); err != nil {
+			fmt.Printf("     ❌ [%s] Domain MRS 编译失败: %v\n", targetName, err)
+		} else {
+			fmt.Printf("     📦 [%s] Domain MRS 已生成 (%d 条)\n", targetName, len(domainPayloads))
+		}
+	}
+
+	if len(ipPayloads) > 0 {
+		ipTargetName := baseName + "_IP.mrs"
+		ipOutPath := filepath.Join(mrsDir, ipTargetName)
+		if err := writeMrsFile(ipOutPath, ipPayloads, constant.IPCIDR); err != nil {
+			fmt.Printf("     ❌ [%s] IP-CIDR MRS 编译失败: %v\n", ipTargetName, err)
+		} else {
+			fmt.Printf("     📦 [%s] IP-CIDR MRS 已生成 (%d 条)\n", ipTargetName, len(ipPayloads))
+		}
+	}
+}
+
+// =====================================================================
+// 1. 策略文件去重 + 自动同步输出 MRS (源规则不变，冗余项仅注释)
+// =====================================================================
+func processSingleFiles(inputFiles []string, rulesDir, mrsDir string) error {
+	os.MkdirAll(rulesDir, 0755)
+	os.MkdirAll(mrsDir, 0755)
+	fmt.Println("▶️ [阶段 1/3] 正在执行单文件去重并自动编译 MRS...")
 
 	for _, fileName := range inputFiles {
 		file, err := os.Open(fileName)
@@ -187,9 +262,10 @@ func processSingleFiles(inputFiles []string, outputDir string) error {
 		localSuffixPool := buildSuffixPool(localRawSuffixes)
 		localPrefixPool := buildPrefixPool(localRawCIDRs)
 		localWritten := make(map[string]bool)
+		var activeRules []RuleLine
 
 		pureName := strings.TrimSuffix(filepath.Base(fileName), ".list")
-		basePath := filepath.Join(outputDir, pureName)
+		basePath := filepath.Join(rulesDir, pureName)
 		outputFileName := fmt.Sprintf("%s.list", basePath)
 		outFile, _ := os.Create(outputFileName)
 		writer := bufio.NewWriter(outFile)
@@ -239,6 +315,7 @@ func processSingleFiles(inputFiles []string, outputDir string) error {
 			}
 
 			localWritten[line.UniqueKey] = true
+			activeRules = append(activeRules, line)
 			formattedLine := line.Raw + "\n"
 
 			if currentSize+len(formattedLine) > maxFileSize {
@@ -268,19 +345,24 @@ func processSingleFiles(inputFiles []string, outputDir string) error {
 			}
 		}
 		fmt.Printf("  ✅ [%s] 单文件去重完成\n", pureName)
+
+		// 自动同步编译对应的 MRS（自动拆分 Domain 与 IP）
+		compileMrsFromRules(pureName, activeRules, mrsDir)
 	}
 	return nil
 }
 
 // =====================================================================
-// 2. 去广告合集生成 (全局跨文件)
+// 2. 去广告合集生成 (全局跨文件) + 自动输出 AdBlock.mrs
 // =====================================================================
-func buildGlobalAdBlock(inputFiles []string, outputDir string) error {
-	fmt.Println("\n▶️ [阶段 2/4] 正在构建去广告合集 (MOSDNS & AdBlock)...")
-	os.MkdirAll(outputDir, 0755)
+func buildGlobalAdBlock(inputFiles []string, rulesDir, mrsDir string) error {
+	fmt.Println("\n▶️ [阶段 2/3] 正在构建去广告合集 (MOSDNS / AdBlock / MRS)...")
+	os.MkdirAll(rulesDir, 0755)
+	os.MkdirAll(mrsDir, 0755)
 
 	var allLines []RuleLine
 	var globalRawSuffixes []string
+	var globalRawCIDRs []string
 
 	for _, fileName := range inputFiles {
 		file, err := os.Open(fileName)
@@ -295,6 +377,8 @@ func buildGlobalAdBlock(inputFiles []string, outputDir string) error {
 				allLines = append(allLines, rl)
 				if rl.RuleType == "DOMAIN-SUFFIX" {
 					globalRawSuffixes = append(globalRawSuffixes, rl.Value)
+				} else if rl.RuleType == "IP-CIDR" || rl.RuleType == "IP-CIDR6" {
+					globalRawCIDRs = append(globalRawCIDRs, rl.Value)
 				}
 			}
 		}
@@ -302,8 +386,10 @@ func buildGlobalAdBlock(inputFiles []string, outputDir string) error {
 	}
 
 	globalSuffixPool := buildSuffixPool(globalRawSuffixes)
+	globalPrefixPool := buildPrefixPool(globalRawCIDRs)
 
 	var clashAdRules []string
+	var activeRules []RuleLine
 	var mosdnsKeyword, mosdnsDomain, mosdnsFull, mosdnsIp []string
 	uniqueOutput := make(map[string]bool)
 
@@ -324,6 +410,11 @@ func buildGlobalAdBlock(inputFiles []string, outputDir string) error {
 			if absorbed {
 				redundantNote = fmt.Sprintf("# %s  # [全局降维冗余] 被全局 DOMAIN-SUFFIX,%s 包含", rl.Raw, parent)
 			}
+		} else if rl.RuleType == "IP-CIDR" || rl.RuleType == "IP-CIDR6" {
+			absorbed, parent := isAbsorbedByPrefix(rl.Value, globalPrefixPool)
+			if absorbed {
+				redundantNote = fmt.Sprintf("# %s  # [全局IP网段冗余] 被全局 %s,%s 包含", rl.Raw, rl.RuleType, parent)
+			}
 		}
 
 		if redundantNote != "" {
@@ -332,6 +423,7 @@ func buildGlobalAdBlock(inputFiles []string, outputDir string) error {
 		}
 
 		uniqueOutput[rl.UniqueKey] = true
+		activeRules = append(activeRules, rl)
 		clashAdRules = append(clashAdRules, rl.Raw)
 
 		var mosdnsStr string
@@ -361,7 +453,7 @@ func buildGlobalAdBlock(inputFiles []string, outputDir string) error {
 		}
 	}
 
-	clashOutPath := filepath.Join(outputDir, "Adblock.list")
+	clashOutPath := filepath.Join(rulesDir, "Adblock.list")
 	clashFile, _ := os.Create(clashOutPath)
 	cw := bufio.NewWriter(clashFile)
 	fmt.Fprintf(cw, "# 全局去重广告拦截合集\n# 生成时间: %s\n# 包含原始记录: %d 条\n\n", time.Now().Format("2006-01-02 15:04:05"), len(clashAdRules))
@@ -375,7 +467,7 @@ func buildGlobalAdBlock(inputFiles []string, outputDir string) error {
 	sort.Strings(mosdnsFull)
 	sort.Strings(mosdnsIp)
 
-	mosdnsOutPath := filepath.Join(outputDir, "mosdns_rules.txt")
+	mosdnsOutPath := filepath.Join(rulesDir, "mosdns_rules.txt")
 	mosdnsFile, _ := os.Create(mosdnsOutPath)
 	mw := bufio.NewWriter(mosdnsFile)
 	fmt.Fprintf(mw, "# MOSDNS 规则生成时间: %s\n# 有效规则统计 - Keyword: %d, Domain: %d, Full: %d, IP-CIDR: %d\n\n",
@@ -392,78 +484,16 @@ func buildGlobalAdBlock(inputFiles []string, outputDir string) error {
 	mosdnsFile.Close()
 	fmt.Printf("  ✅ [%s] 已生成\n", mosdnsOutPath)
 
+	// 自动编译 AdBlock.mrs（保持大写 B 兼容现有订阅配置）
+	compileMrsFromRules("AdBlock", activeRules, mrsDir)
+
 	return nil
 }
 
 // =====================================================================
-// 3. MRS 编译模块
-// =====================================================================
-type MrsTask struct {
-	TargetName string
-	Sources    []string
-}
-
-func compileMrsTasks(tasks []MrsTask, outputDir string) {
-	os.MkdirAll(outputDir, 0755)
-	fmt.Println("\n▶️ [阶段 3/4] 开始执行 MRS 编译任务...")
-
-	for _, task := range tasks {
-		var allPayloads []string
-		payloadSet := make(map[string]bool)
-
-		for _, source := range task.Sources {
-			file, err := os.Open(source)
-			if err != nil {
-				continue
-			}
-
-			scanner := bufio.NewScanner(file)
-			for scanner.Scan() {
-				rl := parseRuleLine(scanner.Text())
-				if rl.IsComment || rl.RuleType == "" {
-					continue
-				}
-				if rl.RuleType == "DOMAIN" || rl.RuleType == "DOMAIN-SUFFIX" {
-					p := rl.Value
-					if rl.RuleType == "DOMAIN-SUFFIX" {
-						p = "+." + strings.TrimPrefix(p, ".")
-					}
-					if !payloadSet[p] {
-						payloadSet[p] = true
-						allPayloads = append(allPayloads, p)
-					}
-				}
-			}
-			file.Close()
-		}
-
-		if len(allPayloads) > 0 {
-			outPath := filepath.Join(outputDir, task.TargetName)
-			outFile, _ := os.Create(outPath)
-
-			err := func() (err error) {
-				defer func() {
-					if r := recover(); r != nil {
-						err = fmt.Errorf("%v", r)
-					}
-				}()
-				return ruleProvider.ConvertToMrs([]byte(strings.Join(allPayloads, "\n")), constant.Domain, constant.TextRule, outFile)
-			}()
-			outFile.Close()
-
-			if err != nil {
-				fmt.Printf("  ❌ [%s] 编译失败: %v\n", task.TargetName, err)
-			} else {
-				fmt.Printf("  ✅ [%s] 编译完成 (包含 %d 条有效规则)\n", task.TargetName, len(allPayloads))
-			}
-		}
-	}
-}
-
-// =====================================================================
-//  4. NoQUIC (禁用 UDP 443) 规则生成模块
-//     保留源文件不变；直接保留并转换 DOMAIN-KEYWORD / KEYWORD，不参与覆盖检测
-//     仅对完全重复、域名后缀层级冗余、IP网段冗余做注释
+//  3. NoQUIC (禁用 UDP 443) 规则生成模块
+//     注意：Mihomo 的 MRS 格式不支持 AND/NETWORK/DST-PORT 逻辑规则，
+//     因此 NoQUIC 规则仅输出为 classical .list 格式保留在 ./Rules 下
 //
 // =====================================================================
 type NoQuicTask struct {
@@ -482,7 +512,7 @@ func isSupportedNoQuicType(rType string) bool {
 
 func buildNoQuicRules(tasks []NoQuicTask, outputDir string) error {
 	os.MkdirAll(outputDir, 0755)
-	fmt.Println("\n▶️ [阶段 4/4] 正在生成 NoQUIC (UDP 443 拦截) 规则集...")
+	fmt.Println("\n▶️ [阶段 3/3] 正在生成 NoQUIC (UDP 443 拦截) 规则集...")
 
 	for _, task := range tasks {
 		var allLines []RuleLine
@@ -535,7 +565,7 @@ func buildNoQuicRules(tasks []NoQuicTask, outputDir string) error {
 		}
 		writer := bufio.NewWriter(outFile)
 
-		fmt.Fprintf(writer, "# NoQUIC, 避免youtube等速度不佳 (禁用 UDP 443) 规则集\n")
+		fmt.Fprintf(writer, "# NoQUIC (禁用 UDP 443) 规则集\n")
 		fmt.Fprintf(writer, "# 源文件: %s\n", strings.Join(task.Sources, ", "))
 		fmt.Fprintf(writer, "# 生成时间: %s\n", time.Now().Format("2006-01-02 15:04:05"))
 
@@ -606,7 +636,7 @@ func buildNoQuicRules(tasks []NoQuicTask, outputDir string) error {
 func main() {
 	fmt.Println("🚀 开始执行自动化规则构建任务...")
 
-	// 1. 单文件去重输入列表
+	// 1. 单文件去重输入列表（自动在 ./Rules 生成 .list，并同步在 ./Mrs 生成 .mrs 与 _IP.mrs）
 	singleProcessFiles := []string{
 		"./MyCN.list",
 		"./MyProxy.list",
@@ -619,9 +649,9 @@ func main() {
 		"./ChinaDomain.list",
 		"./BlockiOSUpdate.list",
 	}
-	processSingleFiles(singleProcessFiles, "./Rules")
+	processSingleFiles(singleProcessFiles, "./Rules", "./Mrs")
 
-	// 2. 全局去广告输入列表
+	// 2. 全局去广告输入列表（自动生成 Adblock.list、mosdns_rules.txt 及 AdBlock.mrs）
 	adBlockSources := []string{
 		"./BanProgramAD.list",
 		"./BanAD.list",
@@ -629,27 +659,10 @@ func main() {
 		"./BanEasyListChina.list",
 		"./BanEasyPrivacy.list",
 	}
-	buildGlobalAdBlock(adBlockSources, "./Rules")
+	buildGlobalAdBlock(adBlockSources, "./Rules", "./Mrs")
 
-	// 3. MRS 编译输入列表
-	mrsTasks := []MrsTask{
-		{
-			TargetName: "AdBlock.mrs",
-			Sources: []string{
-				"./Rules/Adblock.list",
-			},
-		},
-		{
-			TargetName: "ProxyGFW.mrs",
-			Sources: []string{
-				"./Rules/ProxyGFW.list",
-			},
-		},
-	}
-	compileMrsTasks(mrsTasks, "./Mrs")
-
-	// 4. NoQUIC (禁用 UDP 443) 规则生成输入列表
-	// 提示：直接配置源规则文件即可，支持单文件或多文件合并；源规则不会被修改
+	// 3. NoQUIC (禁用 UDP 443) 规则生成输入列表
+	// 提示：MRS 不支持逻辑规则，因此输出为 .list 保留在 ./Rules 下
 	noQuicTasks := []NoQuicTask{
 		{
 			TargetName: "GoogleNoQUIC.list",
@@ -662,12 +675,6 @@ func main() {
 		// 	TargetName: "AINoQUIC.list",
 		// 	Sources: []string{
 		// 		"./AI.list",
-		// 	},
-		// },
-		// {
-		// 	TargetName: "MediaNoQUIC.list",
-		// 	Sources: []string{
-		// 		"./ProxyMedia.list",
 		// 	},
 		// },
 	}
