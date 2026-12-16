@@ -1,6 +1,6 @@
 # 全局去重广告拦截合集
-# 生成时间: 2026-12-07 09:29:13
-# 包含原始记录: 91252 条
+# 生成时间: 2026-12-16 14:29:43
+# 包含原始记录: 91251 条
 
 DOMAIN,app-analytics-services.com
 DOMAIN-SUFFIX,api-access.pangolin-sdk-toutiao1.com
@@ -1574,7 +1574,6 @@ DOMAIN-SUFFIX,optimix.cn
 DOMAIN-SUFFIX,optimizelyapis.com
 DOMAIN-SUFFIX,overture.com
 DOMAIN-SUFFIX,p0y.cn
-# DOMAIN-SUFFIX,pagechoice.net  # [全局完全重复]
 DOMAIN-SUFFIX,pingdom.net
 DOMAIN-SUFFIX,plugrush.com
 DOMAIN-SUFFIX,popin.cc

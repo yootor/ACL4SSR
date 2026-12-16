@@ -1,8 +1,5 @@
 #去重后的规则, 来源: https://github.com/ACL4SSR/ACL4SSR
-# 生成时间: 2026-12-07 09:29:12
-
-# YouTubeMusic
-# DOMAIN,music.youtube.com  # [降维冗余] 已被本文件内 DOMAIN-SUFFIX,youtube.com 包含
+# 生成时间: 2026-12-16 14:29:43
 
 # YouTube
 DOMAIN-KEYWORD,youtube
@@ -13,7 +10,7 @@ DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,youtubeeducation.com
 DOMAIN-SUFFIX,youtubegaming.com
 DOMAIN-SUFFIX,youtubekids.com
-#DOMAIN-SUFFIX,gvt2.com
+DOMAIN-SUFFIX,gvt2.com
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube.com
@@ -23,6 +20,19 @@ DOMAIN-SUFFIX,googleusercontent.com
 DOMAIN-SUFFIX,google.com
 DOMAIN-SUFFIX,xn--ngstr-lra8j.com
 DOMAIN-SUFFIX,gstatic.com
+
+#Gemini
+DOMAIN,ai.google.dev
+DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,deepmind.google
+DOMAIN-SUFFIX,generativeai.google
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-KEYWORD,colab
+DOMAIN-KEYWORD,developerprofiles
+DOMAIN-KEYWORD,generativelanguage
+DOMAIN-KEYWORD,gmail
+DOMAIN-KEYWORD,google
 
 #Google
 DOMAIN-SUFFIX,cloudproxy.app
@@ -46,18 +56,7 @@ DOMAIN-SUFFIX,googletagservices.com
 DOMAIN-SUFFIX,gtm.oasisfeng.com
 DOMAIN-SUFFIX,recaptcha.net
 
-#Gemini
-DOMAIN,ai.google.dev
-DOMAIN-SUFFIX,deepmind.com
-DOMAIN-SUFFIX,deepmind.google
-DOMAIN-SUFFIX,generativeai.google
-DOMAIN-SUFFIX,claude.ai
-DOMAIN-SUFFIX,claude.com
-DOMAIN-KEYWORD,colab
-DOMAIN-KEYWORD,developerprofiles
-DOMAIN-KEYWORD,generativelanguage
-DOMAIN-KEYWORD,gmail
-DOMAIN-KEYWORD,google
+
 
 #增加Google ChinaIP、Google FCM 、GoogleEarth 、GoogleCN
 # 内容：GoogleFCM 谷歌推送服务& Google China特殊处理
@@ -67,14 +66,6 @@ IP-CIDR,64.233.187.188/32,no-resolve
 IP-CIDR,64.233.188.188/32,no-resolve
 IP-CIDR,64.233.189.188/32,no-resolve
 IP-CIDR,74.125.0.0/16,no-resolve
-IP-CIDR,74.125.23.188/32,no-resolve
-IP-CIDR,74.125.24.188/32,no-resolve
-IP-CIDR,74.125.28.188/32,no-resolve
-IP-CIDR,74.125.127.188/32,no-resolve
-IP-CIDR,74.125.137.188/32,no-resolve
-IP-CIDR,74.125.203.188/32,no-resolve
-IP-CIDR,74.125.204.188/32,no-resolve
-IP-CIDR,74.125.206.188/32,no-resolve
 IP-CIDR,108.177.125.188/32,no-resolve
 IP-CIDR,120.232.181.162/32,no-resolve
 IP-CIDR,120.241.147.226/32,no-resolve
@@ -92,8 +83,6 @@ IP-CIDR,172.217.219.188/32,no-resolve
 IP-CIDR,172.253.63.188/32,no-resolve
 IP-CIDR,172.253.122.188/32,no-resolve
 IP-CIDR,173.194.0.0/16,no-resolve
-IP-CIDR,173.194.175.188/32,no-resolve
-IP-CIDR,173.194.218.188/32,no-resolve
 IP-CIDR,180.163.150.162/32,no-resolve
 IP-CIDR,180.163.150.34/32,no-resolve
 IP-CIDR,180.163.151.162/32,no-resolve
