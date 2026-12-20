@@ -1,8 +1,12 @@
 #去重后的规则, 来源: https://github.com/ACL4SSR/ACL4SSR
-# 生成时间: 2026-12-16 15:44:01
+# 生成时间: 2026-12-20 20:54:01
 
 # YouTube
-DOMAIN-KEYWORD,youtube
+DOMAIN-SUFFIX,youtube
+DOMAIN-SUFFIX,youtubemobilesupport.com
+DOMAIN-SUFFIX,youtube.co.uk
+DOMAIN-SUFFIX,youtube.co.jp
+DOMAIN-SUFFIX,youtube.jp
 DOMAIN-SUFFIX,googleapis.com
 DOMAIN-SUFFIX,ggpht.com
 DOMAIN-SUFFIX,googlevideo.com
@@ -22,17 +26,58 @@ DOMAIN-SUFFIX,xn--ngstr-lra8j.com
 DOMAIN-SUFFIX,gstatic.com
 
 #Gemini
-DOMAIN,ai.google.dev
 DOMAIN-SUFFIX,deepmind.com
-DOMAIN-SUFFIX,deepmind.google
-DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.com
-DOMAIN-KEYWORD,colab
-DOMAIN-KEYWORD,developerprofiles
-DOMAIN-KEYWORD,generativelanguage
-DOMAIN-KEYWORD,gmail
-DOMAIN-KEYWORD,google
+DOMAIN-SUFFIX,colab.new
+DOMAIN-SUFFIX,gmail.com
+DOMAIN-SUFFIX,googlemail.com
+DOMAIN-SUFFIX,google
+DOMAIN-SUFFIX,goog
+DOMAIN-SUFFIX,google.ai
+DOMAIN-SUFFIX,google.app
+DOMAIN-SUFFIX,google.dev
+DOMAIN-SUFFIX,google.io
+DOMAIN-SUFFIX,google.net
+DOMAIN-SUFFIX,google.org
+DOMAIN-SUFFIX,google.cn
+DOMAIN-SUFFIX,google.ca
+DOMAIN-SUFFIX,google.de
+DOMAIN-SUFFIX,google.es
+DOMAIN-SUFFIX,google.fr
+DOMAIN-SUFFIX,google.it
+DOMAIN-SUFFIX,google.nl
+DOMAIN-SUFFIX,google.ru
+DOMAIN-SUFFIX,google.co.in
+DOMAIN-SUFFIX,google.co.jp
+DOMAIN-SUFFIX,google.co.kr
+DOMAIN-SUFFIX,google.co.uk
+DOMAIN-SUFFIX,google.com.au
+DOMAIN-SUFFIX,google.com.br
+DOMAIN-SUFFIX,google.com.hk
+DOMAIN-SUFFIX,google.com.sg
+DOMAIN-SUFFIX,google.com.tw
+DOMAIN-SUFFIX,google-analytics.com
+DOMAIN-SUFFIX,googleadservices.com
+DOMAIN-SUFFIX,googleblog.com
+DOMAIN-SUFFIX,googlecommerce.com
+DOMAIN-SUFFIX,googledomains.com
+DOMAIN-SUFFIX,googledrive.com
+DOMAIN-SUFFIX,googleearth.com
+DOMAIN-SUFFIX,googlefiber.net
+DOMAIN-SUFFIX,googlemaps.com
+DOMAIN-SUFFIX,googleoptimize.com
+DOMAIN-SUFFIX,googlepages.com
+DOMAIN-SUFFIX,googlepay.com
+DOMAIN-SUFFIX,googleplay.com
+DOMAIN-SUFFIX,googleplus.com
+DOMAIN-SUFFIX,googlescholar.com
+DOMAIN-SUFFIX,googlesource.com
+DOMAIN-SUFFIX,googlesyndication.com
+DOMAIN-SUFFIX,googletraveladservices.com
+DOMAIN-SUFFIX,googleweblight.com
+DOMAIN-SUFFIX,googlezip.net
+DOMAIN-SUFFIX,withgoogle.com
 
 #Google
 DOMAIN-SUFFIX,cloudproxy.app
@@ -50,7 +95,6 @@ DOMAIN-SUFFIX,gvt3.com
 DOMAIN-SUFFIX,265.com
 DOMAIN-SUFFIX,app-measurement.com
 DOMAIN-SUFFIX,clickserve.dartsearch.net
-DOMAIN-SUFFIX,pki.goog
 DOMAIN-SUFFIX,googletagmanager.com
 DOMAIN-SUFFIX,googletagservices.com
 DOMAIN-SUFFIX,gtm.oasisfeng.com

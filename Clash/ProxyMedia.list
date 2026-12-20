@@ -18,7 +18,14 @@ IP-CIDR6,2001:b28:f23d::/48,no-resolve
 IP-CIDR6,2001:b28:f23f::/48,no-resolve
 
 # 内容：Twitter
-DOMAIN-KEYWORD,twitter
+DOMAIN-SUFFIX,twitter.biz
+DOMAIN-SUFFIX,twitter.co
+DOMAIN-SUFFIX,twitter.org
+DOMAIN-SUFFIX,twittercommunity.com
+DOMAIN-SUFFIX,twitterflightschool.com
+DOMAIN-SUFFIX,twitterinc.com
+DOMAIN-SUFFIX,twitteroauth.com
+DOMAIN-SUFFIX,twitterstat.us
 DOMAIN-SUFFIX,periscope.tv
 DOMAIN-SUFFIX,pscp.tv
 DOMAIN-SUFFIX,t.co
@@ -43,7 +50,11 @@ DOMAIN-SUFFIX,edgedatg.com
 DOMAIN-SUFFIX,go.com
 
 # AbemaTV
-DOMAIN-KEYWORD,abematv.akamaized.net
+DOMAIN-SUFFIX,abematv.akamaized.net
+DOMAIN-SUFFIX,linear-abematv.akamaized.net
+DOMAIN-SUFFIX,vod-abematv.akamaized.net
+DOMAIN-SUFFIX,ds-linear-abematv.akamaized.net
+DOMAIN-SUFFIX,ds-vod-abematv.akamaized.net
 DOMAIN,api-abematv.bucketeer.jp
 DOMAIN-SUFFIX,abema-tv.com
 DOMAIN-SUFFIX,abema.io
@@ -57,7 +68,10 @@ DOMAIN-SUFFIX,c4assets.com
 DOMAIN-SUFFIX,channel4.com
 
 # Amazon
-DOMAIN-KEYWORD,avoddashs
+DOMAIN-SUFFIX,avoddashsww-a.akamaihd.net
+DOMAIN-SUFFIX,avoddashswwa.akamaihd.net
+DOMAIN-SUFFIX,avoddashsww-a.akamaized.net
+DOMAIN-SUFFIX,avoddashswwa.akamaized.net
 DOMAIN,atv-ps.amazon.com
 DOMAIN,avodmp4s3ww-a.akamaihd.net
 DOMAIN,d1v5ir2lpwr8os.cloudfront.net
@@ -79,8 +93,11 @@ DOMAIN-SUFFIX,pv-cdn.net
 DOMAIN-SUFFIX,seattlespheres.com
 
 # BBCiPlayer
-DOMAIN-KEYWORD,bbcfmt
-DOMAIN-KEYWORD,uk-live
+DOMAIN-SUFFIX,bbcfmt.s.llnwi.net
+DOMAIN-SUFFIX,vs-cmaf-push-uk-live.akamaized.net
+DOMAIN-SUFFIX,vs-cmaf-pushb-uk-live.akamaized.net
+DOMAIN-SUFFIX,vs-dash-uk-live.akamaized.net
+DOMAIN-SUFFIX,vs-hls-uk-live.akamaized.net
 DOMAIN,aod-dash-uk-live.akamaized.net
 DOMAIN,aod-hls-uk-live.akamaized.net
 DOMAIN,vod-dash-uk-live.akamaized.net
@@ -102,7 +119,9 @@ DOMAIN-SUFFIX,bahamut.com.tw
 DOMAIN-SUFFIX,gamer.com.tw
 
 # DAZN
-DOMAIN-KEYWORD,voddazn
+DOMAIN-SUFFIX,voddazn.akamaized.net
+DOMAIN-SUFFIX,voddazn-a.akamaihd.net
+DOMAIN-SUFFIX,dazn-aws.com
 DOMAIN-SUFFIX,d151l6v8er5bdm.cloudfront.net
 DOMAIN-SUFFIX,d1sgwhnao7452x.cloudfront.net
 DOMAIN-SUFFIX,dazn-api.com
@@ -159,8 +178,13 @@ DOMAIN-SUFFIX,hbomaxcdn.com
 DOMAIN-SUFFIX,hbonow.com
 
 # HBO_GO_HKG
-DOMAIN-KEYWORD,.hbogoasia.
-DOMAIN-KEYWORD,hbogoasia
+DOMAIN-SUFFIX,hbogoasia.id
+DOMAIN-SUFFIX,hbogoasia.my
+DOMAIN-SUFFIX,hbogoasia.ph
+DOMAIN-SUFFIX,hbogoasia.sg
+DOMAIN-SUFFIX,hbogoasia.tw
+DOMAIN-SUFFIX,hbogoasia.vn
+DOMAIN-SUFFIX,hbogoasia.akamaized.net
 DOMAIN,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
 DOMAIN,bcbolthboa-a.akamaihd.net
 DOMAIN,cf-images.ap-southeast-1.prod.boltdns.net
@@ -207,12 +231,12 @@ DOMAIN-SUFFIX,itv.com
 DOMAIN-SUFFIX,itvstatic.com
 
 # JOOX
-DOMAIN-KEYWORD,jooxweb-api
+DOMAIN-SUFFIX,api-jooxtt.sanook.com
 DOMAIN-SUFFIX,joox.com
 
 # Japonx
-DOMAIN-KEYWORD,japonx
-DOMAIN-KEYWORD,japronx
+# DOMAIN-KEYWORD,japonx  # 以下 DOMAIN-SUFFIX 已覆盖
+# DOMAIN-KEYWORD,japronx  # 以下 DOMAIN-SUFFIX 已覆盖
 DOMAIN-SUFFIX,japonx.com
 DOMAIN-SUFFIX,japonx.net
 DOMAIN-SUFFIX,japonx.tv
@@ -248,17 +272,23 @@ DOMAIN-SUFFIX,channel5.com
 DOMAIN-SUFFIX,my5.tv
 
 # MyTVSuper
-DOMAIN-KEYWORD,nowtv100
-DOMAIN-KEYWORD,rthklive
+DOMAIN-SUFFIX,nowtv100-a.akamaihd.net
+DOMAIN-SUFFIX,nowtv100.akamaized.net
+DOMAIN-SUFFIX,rthklive1-lh.akamaihd.net
+DOMAIN-SUFFIX,rthklive2-lh.akamaihd.net
+DOMAIN-SUFFIX,rthklive3-lh.akamaihd.net
+DOMAIN-SUFFIX,rthklive4-lh.akamaihd.net
+DOMAIN-SUFFIX,rthklive5-lh.akamaihd.net
+DOMAIN-SUFFIX,rthklive6-lh.akamaihd.net
 DOMAIN,mytvsuperlimited.hb.omtrdc.net
 DOMAIN,mytvsuperlimited.sc.omtrdc.net
 DOMAIN-SUFFIX,mytvsuper.com
 DOMAIN-SUFFIX,tvb.com
 
 # Netflix
-DOMAIN-KEYWORD,apiproxy-device-prod-nlb-
-DOMAIN-KEYWORD,dualstack.apiproxy-
-DOMAIN-KEYWORD,netflixdnstest
+# DOMAIN-KEYWORD,apiproxy-device-prod-nlb-  # 无法转换为 DOMAIN-SUFFIX（AWS ELB 动态前缀域名）
+# DOMAIN-KEYWORD,dualstack.apiproxy-  # 无法转换为 DOMAIN-SUFFIX（AWS ELB 动态前缀域名）
+# DOMAIN-KEYWORD,netflixdnstest  # 以下 netflixdnstest0-9.com 已覆盖
 DOMAIN,netflix.com.edgesuite.net
 DOMAIN-SUFFIX,fast.com
 DOMAIN-SUFFIX,netflix.com
@@ -303,7 +333,9 @@ DOMAIN-SUFFIX,nicovideo.jp
 DOMAIN-SUFFIX,nimg.jp
 
 # NivodTV
-DOMAIN-KEYWORD,nivod
+DOMAIN-SUFFIX,nivod.cc
+DOMAIN-SUFFIX,nivod.me
+DOMAIN-SUFFIX,nivod4.tv
 DOMAIN-SUFFIX,biggggg.com
 DOMAIN-SUFFIX,mudvod.tv
 DOMAIN-SUFFIX,nbys.tv
@@ -316,7 +348,8 @@ DOMAIN-SUFFIX,nivodz.com
 DOMAIN-SUFFIX,vod360.net
 
 # Olevod
-DOMAIN-KEYWORD,olevod
+DOMAIN-SUFFIX,olevod.me
+DOMAIN-SUFFIX,olevod.org
 DOMAIN-SUFFIX,haiwaikan.com
 DOMAIN-SUFFIX,iole.tv
 DOMAIN-SUFFIX,olehd.com
@@ -347,13 +380,17 @@ DOMAIN-SUFFIX,sndcdn.com
 DOMAIN-SUFFIX,soundcloud.com
 
 # Spotify
-DOMAIN-KEYWORD,-spotify-
+DOMAIN-SUFFIX,audio-ak-spotify-com.akamaized.net
+DOMAIN-SUFFIX,audio4-ak-spotify-com.akamaized.net
+DOMAIN-SUFFIX,heads-ak-spotify-com.akamaized.net
+DOMAIN-SUFFIX,spotify-com.akamaized.net
+DOMAIN-SUFFIX,spotify.com.edgesuite.net
+DOMAIN-SUFFIX,spotifycdn.net
 DOMAIN-SUFFIX,pscdn.co
 DOMAIN-SUFFIX,scdn.co
 DOMAIN-SUFFIX,spoti.fi
 DOMAIN-SUFFIX,spotify.com
 DOMAIN-SUFFIX,spotifycdn.com
-DOMAIN-SUFFIX,spotifycdn.ne
 
 # TIDAL
 DOMAIN-SUFFIX,tidal-cms.s3.amazonaws.com
@@ -365,7 +402,10 @@ DOMAIN,hamifans.emome.net
 DOMAIN-SUFFIX,skyking.com.tw
 
 # TikTok
-DOMAIN-KEYWORD,tiktokcdn
+DOMAIN-SUFFIX,tiktokcdn-eu.com
+DOMAIN-SUFFIX,tiktokcdn-in.com
+DOMAIN-SUFFIX,tiktokcdn-us.com
+DOMAIN-SUFFIX,tiktokcdn.com.akamaized.net
 DOMAIN-SUFFIX,byteoversea.com
 DOMAIN-SUFFIX,ibytedtos.com
 DOMAIN-SUFFIX,ipstatp.com
@@ -377,7 +417,7 @@ DOMAIN-SUFFIX,tiktokcdn.com
 DOMAIN-SUFFIX,tiktokv.com
 
 # Twitch
-DOMAIN-KEYWORD,ttvnw
+# DOMAIN-KEYWORD,ttvnw  # 以下 ttvnw.net 已覆盖
 DOMAIN-SUFFIX,ext-twitch.tv
 DOMAIN-SUFFIX,jtvnw.net
 DOMAIN-SUFFIX,ttvnw.net

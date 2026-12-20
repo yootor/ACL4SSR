@@ -1,6 +1,6 @@
 # 全局去重广告拦截合集
-# 生成时间: 2026-12-16 15:44:01
-# 包含原始记录: 91113 条
+# 生成时间: 2026-12-20 20:54:01
+# 包含原始记录: 91264 条
 
 DOMAIN,app-analytics-services.com
 DOMAIN-SUFFIX,api-access.pangolin-sdk-toutiao1.com
@@ -24,7 +24,8 @@ DOMAIN-SUFFIX,v3.fstats.xyz
 DOMAIN-SUFFIX,wss.haoyundmn.com
 DOMAIN-SUFFIX,new.xiongzhangad.com
 DOMAIN-SUFFIX,alexametrics.com
-DOMAIN-KEYWORD,in-page-push
+DOMAIN-SUFFIX,in-page-push.com
+DOMAIN-SUFFIX,in-page-push.net
 DOMAIN-SUFFIX,adiu.amap.com
 DOMAIN,aboard.apilocate.amap.com
 DOMAIN,apiinit.amap.com
@@ -33,25 +34,30 @@ DOMAIN,logs.amap.com
 DOMAIN-SUFFIX,dualstack-logs.amap.com
 DOMAIN-SUFFIX,optimus-ads.amap.com
 DOMAIN-SUFFIX,page.amap.com
-DOMAIM,optimus-ads.amap.com
 DOMAIN,optimus-ads.amap.com.w.alikunlun.com
 DOMAIN-SUFFIX,u51.me
-DOMAIN-KEYWORD,bds.snssdk.com
-DOMAIN-KEYWORD,p3.pstatp.com
+DOMAIN-SUFFIX,bds.snssdk.com
+DOMAIN-SUFFIX,p3.pstatp.com
 DOMAIN-SUFFIX,bayescom.com
-DOMIAN-SUFFIX,ads.msn.com
-DOMIAN-SUFFIX,ads1.msn.com
-DOMIAN-SUFFIX,ads2.msn.com
-DOMIAN-SUFFIX,bingads.microsoft.com
-DOMIAN-SUFFIX,rads.msn.com
-DOMIAN-SUFFIX,mobileads.msn.com
+DOMAIN-SUFFIX,ads.msn.com
+DOMAIN-SUFFIX,ads1.msn.com
+DOMAIN-SUFFIX,ads2.msn.com
+DOMAIN-SUFFIX,bingads.microsoft.com
+DOMAIN-SUFFIX,rads.msn.com
+DOMAIN-SUFFIX,mobileads.msn.com
 # DOMAIN,acdn.adnxs.com  # [全局降维冗余] 被全局 DOMAIN-SUFFIX,adnxs.com 包含
 # DOMAIN,mediation.adnxs.com  # [全局降维冗余] 被全局 DOMAIN-SUFFIX,adnxs.com 包含
 # DOMAIN,sin3-ib.adnxs.com  # [全局降维冗余] 被全局 DOMAIN-SUFFIX,adnxs.com 包含
 DOMAIN,ad.zijieapi.com
 DOMAIN,applog.zijieapi.com
-DOMAIN-SUFFIX,-normal-lq.zijieapi.com
-DOMAIN-KEYWORD,api.sobot.com
+DOMAIN-SUFFIX,log3-normal-lq.zijieapi.com
+DOMAIN-SUFFIX,log5-normal-lq.zijieapi.com
+DOMAIN-SUFFIX,log6-normal-lq.zijieapi.com
+DOMAIN-SUFFIX,log9-normal-lq.zijieapi.com
+DOMAIN-SUFFIX,mon-normal-lq.zijieapi.com
+DOMAIN-SUFFIX,mssdk-normal-lq.zijieapi.com
+DOMAIN-SUFFIX,tnc3-normal-lq.zijieapi.com
+DOMAIN-SUFFIX,api.sobot.com
 DOMAIN-SUFFIX,cm.ad.bilibili.com
 DOMAIN-SUFFIX,cm.adcommon.bilibili.com
 DOMAIN-SUFFIX,cm.game.bilibili.com
@@ -227,8 +233,8 @@ DOMAIN-SUFFIX,tpns.tencent.com
 DOMAIN-SUFFIX,api.poll.video.qq.com
 DOMAIN-SUFFIX,static-res.qq.com
 # DOMAIN-SUFFIX,stat.tpns.tencent.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,tpns.tencent.com 包含
-DOMAIN-keyword,omgmta.qq.com
-DOMAIN-keyword,omgmta1.qq.com
+DOMAIN-SUFFIX,omgmta.qq.com
+DOMAIN-SUFFIX,omgmta1.qq.com
 # DOMAIN-SUFFIX,c.l.qq.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,l.qq.com 包含
 DOMAIN-SUFFIX,dp3.qq.com
 # DOMAIN-SUFFIX,livep.l.qq.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,l.qq.com 包含
@@ -332,7 +338,7 @@ DOMAIN,vv.video.qq.com
 DOMAIN,wa.gtimg.com
 DOMAIN,wxsnsdy.wxs.qq.com
 DOMAIN,wxsmsdy.video.qq.com
-DOMAIN-KEYWORD,omgmtaw
+DOMAIN-SUFFIX,omgmtaw.qq.com
 DOMAIN,pgdt.gtimg.com
 DOMAIN,wxsnsdythumb.wxs.qq.com
 DOMAIN-SUFFIX,act.qq.com
@@ -342,16 +348,19 @@ DOMAIN-SUFFIX,buluo.qq.com
 DOMAIN-SUFFIX,monitor.qq.com
 DOMAIN-SUFFIX,report.qq.com
 DOMAIN-SUFFIX,uu.qq.com
+IP-CIDR,120.240.95.37/32,no-resolve
 DOMAIN,ad.21cn.com
 DOMAIN,ad.k.21cn.com
-DIMAIN,admarket.21cn.com
+DOMAIN,admarket.21cn.com
 # DOMAIN,adshows.21cn.com  # [全局降维冗余] 被全局 DOMAIN-SUFFIX,adshows.21cn.com 包含
+IP-CIDR,122.229.8.47/32,no-resolve
+IP-CIDR,122.229.29.89/32,no-resolve
 DOMAIN,ads-img-qc.xhscdn.com
 DOMAIN,ads-video-al.xhscdn.com
 DOMAIN,ads-video-qc.xhscdn.com
 DOMAIN,t-ads.xiaohongshu.com
 DOMAIN-SUFFIX,a.youdao.com
-DOMAIN-SUFFIX,DOMAIN-SUFFIXadgeo.corp.163.com
+DOMAIN-SUFFIX,adgeo.corp.163.com
 DOMAIN-SUFFIX,analytics.126.net
 DOMAIN-SUFFIX,bobo.corp.163.com
 DOMAIN-SUFFIX,c.youdao.com
@@ -736,11 +745,12 @@ DOMAIN-SUFFIX,stat.m.jd.com
 DOMAIN-SUFFIX,du.jd.com
 DOMAIN-SUFFIX,cm.jd.com
 DOMAIN-SUFFIX,jddebug.com
-DOMAIN-KEYWORD,kepler.jd.com
-DOMAIN-KEYWORD,bdsp.x.jd.com
-DOMAIN-KEYWORD,keplerapi.jd.com
-DOMAIN-KEYWORD,mapi.m.jd.com
+DOMAIN-SUFFIX,kepler.jd.com
+DOMAIN-SUFFIX,bdsp.x.jd.com
+DOMAIN-SUFFIX,keplerapi.jd.com
+DOMAIN-SUFFIX,mapi.m.jd.com
 DOMAIN,dns.jd.com
+IP-CIDR,101.124.19.122/32,no-resolve
 DOMAIN-SUFFIX,ads.service.kugou.com
 DOMAIN-SUFFIX,adsfile.bssdlbig.kugou.com
 DOMAIN-SUFFIX,d.kugou.com
@@ -968,6 +978,8 @@ DOMAIN,appcloud2.in.zhihu.com
 DOMAIN,mqtt.zhihu.com
 # DOMAIN,sugar.zhihu.com  # [全局降维冗余] 被全局 DOMAIN-SUFFIX,sugar.zhihu.com 包含
 DOMAIN,crash2.zhihu.com
+IP-CIDR,118.89.204.198/32,no-resolve
+# IP-CIDR,118.89.204.198/32,no-resolve  # [全局完全重复]
 DOMAIN-SUFFIX,shrek.6.cn
 DOMAIN-SUFFIX,simba.6.cn
 DOMAIN-SUFFIX,union.6.cn
@@ -1138,6 +1150,20 @@ DOMAIN-SUFFIX,wan.youku.com
 DOMAIN-SUFFIX,ykatr.youku.com
 DOMAIN-SUFFIX,ykrec.youku.com
 DOMAIN-SUFFIX,ykrectab.youku.com
+IP-CIDR,117.177.248.17/32,no-resolve
+IP-CIDR,117.177.248.41/32,no-resolve
+IP-CIDR,223.87.176.139/32,no-resolve
+IP-CIDR,223.87.176.176/32,no-resolve
+IP-CIDR,223.87.177.180/32,no-resolve
+IP-CIDR,223.87.177.182/32,no-resolve
+IP-CIDR,223.87.177.184/32,no-resolve
+IP-CIDR,223.87.177.43/32,no-resolve
+IP-CIDR,223.87.177.47/32,no-resolve
+IP-CIDR,223.87.177.80/32,no-resolve
+IP-CIDR,223.87.182.101/32,no-resolve
+IP-CIDR,223.87.182.102/32,no-resolve
+IP-CIDR,223.87.182.11/32,no-resolve
+IP-CIDR,223.87.182.52/32,no-resolve
 DOMAIN-SUFFIX,azabu-u.ac.jp
 DOMAIN-SUFFIX,couchcoaster.jp
 DOMAIN-SUFFIX,delivery.dmkt-sp.jp
@@ -1229,8 +1255,7 @@ DOMAIN-SUFFIX,exp.17wo.cn
 DOMAIN-SUFFIX,game.51yund.com
 DOMAIN-SUFFIX,ganjituiguang.ganji.com
 DOMAIN-SUFFIX,grand.ele.me
-DOMAIN-SUFFIX,DOMAINing.miarroba.info
-# DOMAIN-SUFFIX,iadsdk.apple.com  # [全局完全重复]
+DOMAIN-SUFFIX,hosting.miarroba.info
 DOMAIN-SUFFIX,image.gentags.com
 DOMAIN-SUFFIX,its-dori.tumblr.com
 DOMAIN-SUFFIX,log.outbrain.com
@@ -1238,7 +1263,6 @@ DOMAIN-SUFFIX,m.12306media.com
 DOMAIN-SUFFIX,media.cheshi-img.com
 DOMAIN-SUFFIX,media.cheshi.com
 DOMAIN-SUFFIX,mobile-pubt.ele.me
-DOMAIN-SUFFIX,mobileads.msn.com
 DOMAIN-SUFFIX,n.cosbot.cn
 DOMAIN-SUFFIX,newton-api.ele.me
 DOMAIN-SUFFIX,ozone.10jqka.com.cn
@@ -1263,29 +1287,39 @@ DOMAIN-SUFFIX,tracker.yhd.com
 DOMAIN-SUFFIX,tralog.ganji.com
 DOMAIN-SUFFIX,up.qingdaonews.com
 DOMAIN-SUFFIX,vaserviece.10jqka.com.cn
-DOMAIN-KEYWORD,admarvel
-DOMAIN-KEYWORD,admaster
-DOMAIN-KEYWORD,adsage
-DOMAIN-KEYWORD,adsensor
-DOMAIN-KEYWORD,adsmogo
-DOMAIN-KEYWORD,adsrvmedia
-DOMAIN-KEYWORD,adsserving
-DOMAIN-KEYWORD,adsystem
-DOMAIN-KEYWORD,adwords
-DOMAIN-KEYWORD,applovin
-DOMAIN-KEYWORD,appsflyer
-DOMAIN-KEYWORD,domob
-DOMAIN-KEYWORD,duomeng
-DOMAIN-KEYWORD,dwtrack
-DOMAIN-KEYWORD,guanggao
-DOMAIN-KEYWORD,omgmta
-DOMAIN-KEYWORD,omniture
-DOMAIN-KEYWORD,partnerad
-DOMAIN-KEYWORD,pingfore
-DOMAIN-KEYWORD,socdm
-DOMAIN-KEYWORD,supersonicads
-DOMAIN-KEYWORD,wlmonitor
-DOMAIN-KEYWORD,zjtoolbar
+DOMAIN-SUFFIX,admaster.com.cn
+DOMAIN-SUFFIX,admaster.com
+DOMAIN-SUFFIX,adsage.com
+DOMAIN-SUFFIX,adsage.cn
+DOMAIN-SUFFIX,adsensor.org
+DOMAIN-SUFFIX,adsensor.com
+DOMAIN-SUFFIX,adsmogo.net
+DOMAIN-SUFFIX,adsmogo.mobi
+DOMAIN-SUFFIX,adsrvmedia.net
+DOMAIN-SUFFIX,adsrvmedia.com
+# DOMAIN-SUFFIX,googleadsserving.cn  # [全局完全重复]
+DOMAIN-SUFFIX,adsserving.com
+DOMAIN-SUFFIX,adsystem.com
+DOMAIN-SUFFIX,adwords.google.com
+DOMAIN-SUFFIX,adwords.com
+# DOMAIN-SUFFIX,applovin.com  # [全局完全重复]
+DOMAIN-SUFFIX,applvn.com
+DOMAIN-SUFFIX,appsflyersdk.com
+DOMAIN-SUFFIX,domob.com
+DOMAIN-SUFFIX,duomeng.com
+DOMAIN-SUFFIX,duomeng.net
+DOMAIN-SUFFIX,duomeng.org
+DOMAIN-SUFFIX,dwtrack.com
+DOMAIN-SUFFIX,dwtrack.net
+# DOMAIN-SUFFIX,omgmta.qq.com  # [全局完全重复]
+# DOMAIN-SUFFIX,omgmta1.qq.com  # [全局完全重复]
+# DOMAIN-SUFFIX,omgmtaw.qq.com  # [全局完全重复]
+DOMAIN-SUFFIX,omniture.com
+# DOMAIN-SUFFIX,partnerad.l.doubleclick.net  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,doubleclick.net 包含
+# DOMAIN-SUFFIX,partnerads.ysm.yahoo.com  # [全局完全重复]
+DOMAIN-SUFFIX,pingfore.qq.com
+DOMAIN-SUFFIX,socdm.com
+DOMAIN-SUFFIX,supersonicads.com
 DOMAIN-SUFFIX,09mk.cn
 DOMAIN-SUFFIX,100peng.com
 DOMAIN-SUFFIX,114la.com
@@ -1456,7 +1490,6 @@ DOMAIN-SUFFIX,gentags.net
 DOMAIN-SUFFIX,gepush.com
 DOMAIN-SUFFIX,getui.com
 DOMAIN-SUFFIX,glispa.com
-DOMAIN-SUFFIX,go-mpulse
 DOMAIN-SUFFIX,go-mpulse.net
 DOMAIN-SUFFIX,godloveme.cn
 DOMAIN-SUFFIX,gridsum.com
@@ -19695,8 +19728,8 @@ DOMAIN-SUFFIX,imwppbluqkaql.space
 DOMAIN-SUFFIX,imwwdjmnfcans.space
 DOMAIN-SUFFIX,imyanmarads.com
 DOMAIN-SUFFIX,in-appadvertising.com
-DOMAIN-SUFFIX,in-page-push.com
-DOMAIN-SUFFIX,in-page-push.net
+# DOMAIN-SUFFIX,in-page-push.com  # [全局完全重复]
+# DOMAIN-SUFFIX,in-page-push.net  # [全局完全重复]
 DOMAIN-SUFFIX,inadequatebuoythin.com
 DOMAIN-SUFFIX,inadequateconsolation.com
 DOMAIN-SUFFIX,inadmissibleeyewitness.com
@@ -35491,7 +35524,7 @@ DOMAIN-SUFFIX,socageharfangcobweb.qpon
 DOMAIN-SUFFIX,socalledflirtingdesignate.com
 DOMAIN-SUFFIX,socalledpushedcollege.com
 DOMAIN-SUFFIX,socde.com
-DOMAIN-SUFFIX,socdm.com
+# DOMAIN-SUFFIX,socdm.com  # [全局完全重复]
 DOMAIN-SUFFIX,socehdiygqknp.site
 DOMAIN-SUFFIX,sociable-corner.pro
 DOMAIN-SUFFIX,sociableretainerrefreshments.com
@@ -45288,6 +45321,110 @@ DOMAIN-SUFFIX,zzxzemoirgkui.website
 DOMAIN-SUFFIX,zzybrnbumgxif.space
 DOMAIN-SUFFIX,zzzmjfixezere.site
 DOMAIN-SUFFIX,zzzmxvoxooaat.site
+IP-CIDR,5.61.55.143/32,no-resolve
+IP-CIDR,23.83.67.164/32,no-resolve
+IP-CIDR,23.109.87.123/32,no-resolve
+IP-CIDR,23.109.121.125/32,no-resolve
+IP-CIDR,23.109.121.254/32,no-resolve
+IP-CIDR,23.109.150.208/32,no-resolve
+IP-CIDR,23.109.150.253/32,no-resolve
+IP-CIDR,23.109.170.19/32,no-resolve
+IP-CIDR,23.109.170.60/32,no-resolve
+IP-CIDR,23.109.170.212/32,no-resolve
+IP-CIDR,23.109.170.228/32,no-resolve
+IP-CIDR,23.109.170.241/32,no-resolve
+IP-CIDR,23.109.170.255/32,no-resolve
+IP-CIDR,23.109.248.14/32,no-resolve
+IP-CIDR,23.109.248.20/32,no-resolve
+IP-CIDR,23.109.248.29/32,no-resolve
+IP-CIDR,23.109.248.125/32,no-resolve
+IP-CIDR,23.109.248.129/32,no-resolve
+IP-CIDR,23.109.248.130/32,no-resolve
+IP-CIDR,23.109.248.135/32,no-resolve
+IP-CIDR,23.109.248.139/32,no-resolve
+IP-CIDR,23.109.248.149/32,no-resolve
+IP-CIDR,23.109.248.174/32,no-resolve
+IP-CIDR,23.109.248.183/32,no-resolve
+IP-CIDR,23.109.248.229/32,no-resolve
+IP-CIDR,23.109.248.247/32,no-resolve
+IP-CIDR,23.195.91.195/32,no-resolve
+IP-CIDR,34.102.137.201/32,no-resolve
+IP-CIDR,35.227.234.222/32,no-resolve
+IP-CIDR,35.232.188.118/32,no-resolve
+IP-CIDR,37.1.209.213/32,no-resolve
+IP-CIDR,37.1.213.100/32,no-resolve
+IP-CIDR,51.77.227.96/32,no-resolve
+IP-CIDR,51.77.227.97/32,no-resolve
+IP-CIDR,51.77.227.98/32,no-resolve
+IP-CIDR,51.77.227.99/32,no-resolve
+IP-CIDR,51.77.227.100/32,no-resolve
+IP-CIDR,51.77.227.101/32,no-resolve
+IP-CIDR,51.77.227.102/32,no-resolve
+IP-CIDR,51.77.227.103/32,no-resolve
+IP-CIDR,51.89.187.136/32,no-resolve
+IP-CIDR,51.89.187.137/32,no-resolve
+IP-CIDR,51.89.187.138/32,no-resolve
+IP-CIDR,51.89.187.139/32,no-resolve
+IP-CIDR,51.89.187.140/32,no-resolve
+IP-CIDR,51.89.187.141/32,no-resolve
+IP-CIDR,51.89.187.142/32,no-resolve
+IP-CIDR,51.89.187.143/32,no-resolve
+IP-CIDR,88.42.84.136/32,no-resolve
+IP-CIDR,141.98.82.232/32,no-resolve
+IP-CIDR,157.90.183.248/32,no-resolve
+IP-CIDR,162.252.214.4/32,no-resolve
+IP-CIDR,167.71.252.38/32,no-resolve
+IP-CIDR,167.99.31.227/32,no-resolve
+IP-CIDR,167.206.10.148/32,no-resolve
+IP-CIDR,172.255.6.2/32,no-resolve
+IP-CIDR,172.255.6.59/32,no-resolve
+IP-CIDR,172.255.6.135/32,no-resolve
+IP-CIDR,172.255.6.137/32,no-resolve
+IP-CIDR,172.255.6.139/32,no-resolve
+IP-CIDR,172.255.6.140/32,no-resolve
+IP-CIDR,172.255.6.150/32,no-resolve
+IP-CIDR,172.255.6.152/32,no-resolve
+IP-CIDR,172.255.6.199/32,no-resolve
+IP-CIDR,172.255.6.217/32,no-resolve
+IP-CIDR,172.255.6.228/32,no-resolve
+IP-CIDR,172.255.6.248/32,no-resolve
+IP-CIDR,172.255.6.252/32,no-resolve
+IP-CIDR,172.255.6.254/32,no-resolve
+IP-CIDR,172.255.103.118/32,no-resolve
+IP-CIDR,185.149.120.173/32,no-resolve
+IP-CIDR,188.42.84.21/32,no-resolve
+IP-CIDR,188.42.84.23/32,no-resolve
+IP-CIDR,188.42.84.110/32,no-resolve
+IP-CIDR,188.42.84.137/32,no-resolve
+IP-CIDR,188.42.84.159/32,no-resolve
+IP-CIDR,188.42.84.160/32,no-resolve
+IP-CIDR,188.42.84.162/32,no-resolve
+IP-CIDR,194.26.232.61/32,no-resolve
+IP-CIDR,203.195.121.0/32,no-resolve
+IP-CIDR,203.195.121.1/32,no-resolve
+IP-CIDR,203.195.121.11/32,no-resolve
+IP-CIDR,203.195.121.24/32,no-resolve
+IP-CIDR,203.195.121.28/32,no-resolve
+IP-CIDR,203.195.121.29/32,no-resolve
+IP-CIDR,203.195.121.34/32,no-resolve
+IP-CIDR,203.195.121.36/32,no-resolve
+IP-CIDR,203.195.121.40/32,no-resolve
+IP-CIDR,203.195.121.46/32,no-resolve
+IP-CIDR,203.195.121.70/32,no-resolve
+IP-CIDR,203.195.121.72/32,no-resolve
+IP-CIDR,203.195.121.73/32,no-resolve
+IP-CIDR,203.195.121.74/32,no-resolve
+IP-CIDR,203.195.121.103/32,no-resolve
+IP-CIDR,203.195.121.119/32,no-resolve
+IP-CIDR,203.195.121.134/32,no-resolve
+IP-CIDR,203.195.121.184/32,no-resolve
+IP-CIDR,203.195.121.195/32,no-resolve
+IP-CIDR,203.195.121.209/32,no-resolve
+IP-CIDR,203.195.121.217/32,no-resolve
+IP-CIDR,203.195.121.219/32,no-resolve
+IP-CIDR,203.195.121.224/32,no-resolve
+IP-CIDR,203.195.121.229/32,no-resolve
+IP-CIDR,212.117.186.252/32,no-resolve
 DOMAIN-SUFFIX,003store.com
 DOMAIN-SUFFIX,007bq3y7e5.com
 DOMAIN-SUFFIX,00k456wyh.com
@@ -50792,13 +50929,18 @@ DOMAIN-SUFFIX,zyy25t69u.com
 DOMAIN-SUFFIX,zzfxfz.com
 DOMAIN-SUFFIX,zzhizbzowrzlvy.com
 DOMAIN-SUFFIX,zzuccikqt.com
+IP-CIDR,23.231.151.252/32,no-resolve
+IP-CIDR,60.190.139.164/32,no-resolve
+IP-CIDR,154.7.80.158/32,no-resolve
+IP-CIDR,194.59.220.161/32,no-resolve
+IP-CIDR,205.209.138.102/32,no-resolve
 DOMAIN-SUFFIX,0.myikas.com
 DOMAIN-SUFFIX,0.net.easyjet.com
 DOMAIN-SUFFIX,00px.net
 DOMAIN-SUFFIX,07b3.pandasuite.io
 DOMAIN-SUFFIX,0ddf.pandasuite.io
 DOMAIN-SUFFIX,0sbm.consobaby.co.uk
-DOMAIN-SUFFIX,0tfsd2rwwu3xjstb.edge41.testandtarget.omniture.com
+# DOMAIN-SUFFIX,0tfsd2rwwu3xjstb.edge41.testandtarget.omniture.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,omniture.com 包含
 DOMAIN-SUFFIX,1.ftb.al
 DOMAIN-SUFFIX,10008919.pomelo.fashion
 DOMAIN-SUFFIX,10079290.fluz.app
@@ -50847,13 +50989,13 @@ DOMAIN-SUFFIX,1j2n061x3td.www.digi.no
 DOMAIN-SUFFIX,1k5vz1ejbcx.staging.probemas.com
 DOMAIN-SUFFIX,1kpv4njzilv.community.intersystems.com
 DOMAIN-SUFFIX,1l-hit.mail.ru
-DOMAIN-SUFFIX,1ps6e7sort397gy9.edge46.testandtarget.omniture.com
+# DOMAIN-SUFFIX,1ps6e7sort397gy9.edge46.testandtarget.omniture.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,omniture.com 包含
 DOMAIN-SUFFIX,1rer.hummel.net
 DOMAIN-SUFFIX,1stparty.equifax.co.uk
 DOMAIN-SUFFIX,1to1.bbva.com
 DOMAIN-SUFFIX,1vyt1eguj27.ommasign.com
 DOMAIN-SUFFIX,2.wantsext.me
-DOMAIN-SUFFIX,20.edge46.testandtarget.omniture.com
+# DOMAIN-SUFFIX,20.edge46.testandtarget.omniture.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,omniture.com 包含
 DOMAIN-SUFFIX,20bd.pandasuite.io
 DOMAIN-SUFFIX,2143.pandasuite.io
 DOMAIN-SUFFIX,21fhq0t574p.talentkit.io
@@ -56893,7 +57035,7 @@ DOMAIN-SUFFIX,app.goto.dowjones.com
 DOMAIN-SUFFIX,app.gozips.com
 DOMAIN-SUFFIX,app.grabon.in
 DOMAIN-SUFFIX,app.grapevine.in
-DOMAIN-SUFFIX,app.green.omniture.com
+# DOMAIN-SUFFIX,app.green.omniture.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,omniture.com 包含
 DOMAIN-SUFFIX,app.greenweez.com
 DOMAIN-SUFFIX,app.griztix.umt.edu
 DOMAIN-SUFFIX,app.growth.orange-business.com
@@ -58039,7 +58181,7 @@ DOMAIN-SUFFIX,banana.le.com
 DOMAIN-SUFFIX,bancopostapremia.bancoposta.it
 DOMAIN-SUFFIX,bank.svb.com
 DOMAIN-SUFFIX,banks.adpinfo.com
-DOMAIN-SUFFIX,banner.appsflyersdk.com
+# DOMAIN-SUFFIX,banner.appsflyersdk.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,appsflyersdk.com 包含
 DOMAIN-SUFFIX,banstat.nadavi.net
 DOMAIN-SUFFIX,bapages.carte-gr.total.fr
 DOMAIN-SUFFIX,barium.cheezdev.com
@@ -63711,7 +63853,7 @@ DOMAIN-SUFFIX,fpida.yue-japan.com
 DOMAIN-SUFFIX,fpjscdn.net
 DOMAIN-SUFFIX,fpkph.cdnpk.net
 DOMAIN-SUFFIX,fpptmv.mrmarvis.co.uk
-DOMAIN-SUFFIX,fpssl-monitor-dal.omniture.com
+# DOMAIN-SUFFIX,fpssl-monitor-dal.omniture.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,omniture.com 包含
 DOMAIN-SUFFIX,fpt.inxinternational.com
 DOMAIN-SUFFIX,fptls.com
 DOMAIN-SUFFIX,fptls2.com
@@ -63837,7 +63979,7 @@ DOMAIN-SUFFIX,futurebrand.actonservice.com
 DOMAIN-SUFFIX,futursalumnes.uic.es
 DOMAIN-SUFFIX,fuzrct.gutteridge.com
 DOMAIN-SUFFIX,fuzrxc.aboutyou.nl
-DOMAIN-SUFFIX,fvalid.appsflyersdk.com
+# DOMAIN-SUFFIX,fvalid.appsflyersdk.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,appsflyersdk.com 包含
 DOMAIN-SUFFIX,fvc.alcatel-lucent.com
 DOMAIN-SUFFIX,fvuitt.alibabuy.com
 DOMAIN-SUFFIX,fvvyjd.jtv.com
@@ -65515,7 +65657,7 @@ DOMAIN-SUFFIX,ijaabm.usanetwork.com
 DOMAIN-SUFFIX,ijafud.heathcotes.co.nz
 DOMAIN-SUFFIX,ijhlca.lulus.com
 DOMAIN-SUFFIX,ijifwb.green-acres.fr
-DOMAIN-SUFFIX,ik8uf01fm7neloo9.edge41.testandtarget.omniture.com
+# DOMAIN-SUFFIX,ik8uf01fm7neloo9.edge41.testandtarget.omniture.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,omniture.com 包含
 DOMAIN-SUFFIX,ikdxfh.jollyroom.se
 DOMAIN-SUFFIX,ikneio.aquantindia.com
 DOMAIN-SUFFIX,ikvjvw.pharma.mynavi.jp
@@ -72399,7 +72541,7 @@ DOMAIN-SUFFIX,metrics.ocrevus.com
 DOMAIN-SUFFIX,metrics.octanner.com
 DOMAIN-SUFFIX,metrics.oetker.de
 DOMAIN-SUFFIX,metrics.olgaintimates.com
-DOMAIN-SUFFIX,metrics.omniture.com
+# DOMAIN-SUFFIX,metrics.omniture.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,omniture.com 包含
 DOMAIN-SUFFIX,metrics.omya.com
 DOMAIN-SUFFIX,metrics.onecall.com
 DOMAIN-SUFFIX,metrics.onewegg.com
@@ -72592,8 +72734,8 @@ DOMAIN-SUFFIX,metrics.similac.com.tr
 DOMAIN-SUFFIX,metrics.siriusxm.ca
 DOMAIN-SUFFIX,metrics.siriusxm.com
 DOMAIN-SUFFIX,metrics.sisal.it
-DOMAIN-SUFFIX,metrics.sj1.omniture.com
-DOMAIN-SUFFIX,metrics.sjo.omniture.com
+# DOMAIN-SUFFIX,metrics.sj1.omniture.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,omniture.com 包含
+# DOMAIN-SUFFIX,metrics.sjo.omniture.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,omniture.com 包含
 DOMAIN-SUFFIX,metrics.skandia.se
 DOMAIN-SUFFIX,metrics.skipton.co.uk
 DOMAIN-SUFFIX,metrics.skistar.com
@@ -73901,9 +74043,9 @@ DOMAIN-SUFFIX,oesxlp.atlasformen.co.uk
 DOMAIN-SUFFIX,oexcmv.concent.co.jp
 DOMAIN-SUFFIX,offer.coface.com
 DOMAIN-SUFFIX,offer.lyreco.com
-DOMAIN-SUFFIX,offer.omniture.com
-DOMAIN-SUFFIX,offer.sj1.omniture.com
-DOMAIN-SUFFIX,offer.sjo.omniture.com
+# DOMAIN-SUFFIX,offer.omniture.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,omniture.com 包含
+# DOMAIN-SUFFIX,offer.sj1.omniture.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,omniture.com 包含
+# DOMAIN-SUFFIX,offer.sjo.omniture.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,omniture.com 包含
 DOMAIN-SUFFIX,offer.slgnt.eu
 DOMAIN-SUFFIX,offers.desertschools.org
 DOMAIN-SUFFIX,offers.hddistributors.com
@@ -74202,7 +74344,7 @@ DOMAIN-SUFFIX,one2.onestep.fr
 DOMAIN-SUFFIX,onecloud.avaya.com
 DOMAIN-SUFFIX,onelink.taptalk.io
 # DOMAIN-SUFFIX,onelinksmartscript.appsflyer.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,appsflyer.com 包含
-DOMAIN-SUFFIX,onelinksmartscript.appsflyersdk.com
+# DOMAIN-SUFFIX,onelinksmartscript.appsflyersdk.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,appsflyersdk.com 包含
 DOMAIN-SUFFIX,onem.marketing.onemarketinguxp.com
 DOMAIN-SUFFIX,onenet.gakujutsu.com
 DOMAIN-SUFFIX,onesourcebackground.actonservice.com
@@ -76191,7 +76333,7 @@ DOMAIN-SUFFIX,roibest-report-sdk.qiliangjia.com
 DOMAIN-SUFFIX,roinjg.mkluzkoviny.cz
 DOMAIN-SUFFIX,roiscs.actonservice.com
 DOMAIN-SUFFIX,rollbar.actonservice.com
-DOMAIN-SUFFIX,rolt7it2lhml5rxa.edge41.testandtarget.omniture.com
+# DOMAIN-SUFFIX,rolt7it2lhml5rxa.edge41.testandtarget.omniture.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,omniture.com 包含
 DOMAIN-SUFFIX,romotur.actonservice.com
 DOMAIN-SUFFIX,rooms.itsme.cool
 DOMAIN-SUFFIX,rooms.itsme.video
@@ -80096,7 +80238,7 @@ DOMAIN-SUFFIX,smetrics.ok.dk
 DOMAIN-SUFFIX,smetrics.okcashbag.com
 DOMAIN-SUFFIX,smetrics.oliverpeoples.com
 DOMAIN-SUFFIX,smetrics.omdia.com
-DOMAIN-SUFFIX,smetrics.omniture.com
+# DOMAIN-SUFFIX,smetrics.omniture.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,omniture.com 包含
 DOMAIN-SUFFIX,smetrics.ondacero.es
 DOMAIN-SUFFIX,smetrics.oneamerica.com
 DOMAIN-SUFFIX,smetrics.onetrust.com
@@ -88324,7 +88466,7 @@ DOMAIN-SUFFIX,uk.realestate.bnpparibas
 DOMAIN-SUFFIX,uk.sharpmarketing.eu
 DOMAIN-SUFFIX,uk.verintsystemsinc.com
 DOMAIN-SUFFIX,ukaytg.cortefiel.com
-DOMAIN-SUFFIX,ukg6sq48dy4zd6gn.edge41.testandtarget.omniture.com
+# DOMAIN-SUFFIX,ukg6sq48dy4zd6gn.edge41.testandtarget.omniture.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,omniture.com 包含
 DOMAIN-SUFFIX,ukgfxw.satofull.jp
 DOMAIN-SUFFIX,uki2.secureforms.mcafee.com
 DOMAIN-SUFFIX,ukjphn.vitaminler.com
@@ -88951,7 +89093,7 @@ DOMAIN-SUFFIX,vd-test.net.anwalt.de
 DOMAIN-SUFFIX,vde1.voyage-prive.de
 DOMAIN-SUFFIX,vdkjfd.hottopic.com
 DOMAIN-SUFFIX,vdmvyu.falk.de
-DOMAIN-SUFFIX,vdmwntw1of9t8xgd.edge41.testandtarget.omniture.com
+# DOMAIN-SUFFIX,vdmwntw1of9t8xgd.edge41.testandtarget.omniture.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,omniture.com 包含
 DOMAIN-SUFFIX,vdrebz.kathmandu.com.au
 DOMAIN-SUFFIX,vdrfga.deagoshop.ru
 DOMAIN-SUFFIX,vdrigb.8190.jp
@@ -89224,7 +89366,7 @@ DOMAIN-SUFFIX,w88.natgeotv.com
 DOMAIN-SUFFIX,w88.nationalgeographic.com
 DOMAIN-SUFFIX,w9g7dlhw3kaank.www.eldorado.gg
 DOMAIN-SUFFIX,wa.and.co.uk
-DOMAIN-SUFFIX,wa.appsflyersdk.com
+# DOMAIN-SUFFIX,wa.appsflyersdk.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,appsflyersdk.com 包含
 DOMAIN-SUFFIX,wa.baltimoreravens.com
 DOMAIN-SUFFIX,wa.bol.com
 DOMAIN-SUFFIX,wa.castorama.fr
@@ -89561,7 +89703,7 @@ DOMAIN-SUFFIX,webpushstat-sgp.engagelab.com
 DOMAIN-SUFFIX,webpushstat.api.engagelab.cc
 DOMAIN-SUFFIX,webs.hammacher.com
 # DOMAIN-SUFFIX,websdk.appsflyer.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,appsflyer.com 包含
-DOMAIN-SUFFIX,websdk.appsflyersdk.com
+# DOMAIN-SUFFIX,websdk.appsflyersdk.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,appsflyersdk.com 包含
 DOMAIN-SUFFIX,websdkmetrics.blackrock.com
 DOMAIN-SUFFIX,webservices.websitepros.com
 DOMAIN-SUFFIX,website-security.geotrust.com
@@ -91012,7 +91154,7 @@ DOMAIN-SUFFIX,zion-telemetry.api.cnn.io
 DOMAIN-SUFFIX,zion.qbo.intuit.com
 DOMAIN-SUFFIX,zippyfrog.co
 DOMAIN-SUFFIX,ziqrso.24mx.no
-DOMAIN-SUFFIX,zisr3w3i2csfa76m.edge41.testandtarget.omniture.com
+# DOMAIN-SUFFIX,zisr3w3i2csfa76m.edge41.testandtarget.omniture.com  # [全局层级冗余] 被全局 DOMAIN-SUFFIX,omniture.com 包含
 DOMAIN-SUFFIX,ziuggw.archon.pl
 DOMAIN-SUFFIX,ziwewm.tecovas.com
 DOMAIN-SUFFIX,zjbfke.centerparcs.be
@@ -91115,3 +91257,12 @@ DOMAIN-SUFFIX,zz.bdstatic.com
 DOMAIN-SUFFIX,zzaoea.costacrociere.it
 DOMAIN-SUFFIX,zzqyxd.smartpozyczka.pl
 DOMAIN-SUFFIX,zzsqqx.shopjapan.co.jp
+IP-CIDR,0.0.0.1/32,no-resolve
+IP-CIDR,34.215.155.61/32,no-resolve
+IP-CIDR,35.194.26.233/32,no-resolve
+IP-CIDR,35.239.57.233/32,no-resolve
+IP-CIDR,44.228.85.26/32,no-resolve
+IP-CIDR,45.32.105.134/32,no-resolve
+IP-CIDR,77.162.125.199/32,no-resolve
+IP-CIDR,109.123.233.251/32,no-resolve
+IP-CIDR,185.193.38.148/32,no-resolve

@@ -27,7 +27,8 @@ DOMAIN-SUFFIX,v3.fstats.xyz
 DOMAIN-SUFFIX,wss.haoyundmn.com
 DOMAIN-SUFFIX,new.xiongzhangad.com
 DOMAIN-SUFFIX,alexametrics.com
-DOMAIN-KEYWORD,in-page-push
+DOMAIN-SUFFIX,in-page-push.com
+DOMAIN-SUFFIX,in-page-push.net
 
 #高德地图
 DOMAIN-SUFFIX,adiu.amap.com
@@ -38,24 +39,23 @@ DOMAIN,logs.amap.com
 DOMAIN-SUFFIX,dualstack-logs.amap.com
 DOMAIN-SUFFIX,optimus-ads.amap.com
 DOMAIN-SUFFIX,page.amap.com
-DOMAIM,optimus-ads.amap.com
 DOMAIN,optimus-ads.amap.com.w.alikunlun.com
 DOMAIN-SUFFIX,u51.me
 
 # > 抖音
-DOMAIN-KEYWORD,bds.snssdk.com
-DOMAIN-KEYWORD,p3.pstatp.com
+DOMAIN-SUFFIX,bds.snssdk.com
+DOMAIN-SUFFIX,p3.pstatp.com
 
 # > 多多视频
 DOMAIN-SUFFIX,bayescom.com
 
 # > 微软&Outlook
-DOMIAN-SUFFIX,ads.msn.com
-DOMIAN-SUFFIX,ads1.msn.com
-DOMIAN-SUFFIX,ads2.msn.com
-DOMIAN-SUFFIX,bingads.microsoft.com
-DOMIAN-SUFFIX,rads.msn.com
-DOMIAN-SUFFIX,mobileads.msn.com
+DOMAIN-SUFFIX,ads.msn.com
+DOMAIN-SUFFIX,ads1.msn.com
+DOMAIN-SUFFIX,ads2.msn.com
+DOMAIN-SUFFIX,bingads.microsoft.com
+DOMAIN-SUFFIX,rads.msn.com
+DOMAIN-SUFFIX,mobileads.msn.com
 # > Outlook
 DOMAIN,acdn.adnxs.com
 DOMAIN,mediation.adnxs.com
@@ -64,10 +64,17 @@ DOMAIN,sin3-ib.adnxs.com
 #字节跳动
 DOMAIN,ad.zijieapi.com
 DOMAIN,applog.zijieapi.com
-DOMAIN-SUFFIX,-normal-lq.zijieapi.com
+# DOMAIN-SUFFIX,-normal-lq.zijieapi.com  # 无效域名语法（连字符开头无法作为后缀），替换为常见穿山甲/字节日志子域名
+DOMAIN-SUFFIX,log3-normal-lq.zijieapi.com
+DOMAIN-SUFFIX,log5-normal-lq.zijieapi.com
+DOMAIN-SUFFIX,log6-normal-lq.zijieapi.com
+DOMAIN-SUFFIX,log9-normal-lq.zijieapi.com
+DOMAIN-SUFFIX,mon-normal-lq.zijieapi.com
+DOMAIN-SUFFIX,mssdk-normal-lq.zijieapi.com
+DOMAIN-SUFFIX,tnc3-normal-lq.zijieapi.com
 
 # > 哔哩哔哩
-DOMAIN-KEYWORD,api.sobot.com
+DOMAIN-SUFFIX,api.sobot.com
 DOMAIN-SUFFIX,cm.ad.bilibili.com
 DOMAIN-SUFFIX,cm.adcommon.bilibili.com
 DOMAIN-SUFFIX,cm.game.bilibili.com
@@ -267,8 +274,8 @@ DOMAIN-SUFFIX,tpns.tencent.com
 DOMAIN-SUFFIX,api.poll.video.qq.com
 DOMAIN-SUFFIX,static-res.qq.com
 DOMAIN-SUFFIX,stat.tpns.tencent.com
-DOMAIN-keyword,omgmta.qq.com
-DOMAIN-keyword,omgmta1.qq.com
+DOMAIN-SUFFIX,omgmta.qq.com
+DOMAIN-SUFFIX,omgmta1.qq.com
 DOMAIN-SUFFIX,c.l.qq.com
 DOMAIN-SUFFIX,dp3.qq.com
 DOMAIN-SUFFIX,livep.l.qq.com
@@ -375,7 +382,7 @@ DOMAIN,vv.video.qq.com
 DOMAIN,wa.gtimg.com
 DOMAIN,wxsnsdy.wxs.qq.com
 DOMAIN,wxsmsdy.video.qq.com
-DOMAIN-KEYWORD,omgmtaw
+DOMAIN-SUFFIX,omgmtaw.qq.com
 DOMAIN,pgdt.gtimg.com
 DOMAIN,wxsnsdythumb.wxs.qq.com
 DOMAIN-SUFFIX,act.qq.com
@@ -392,7 +399,7 @@ IP-CIDR,120.240.95.37/32,no-resolve
 # > 中国电信
 DOMAIN,ad.21cn.com
 DOMAIN,ad.k.21cn.com
-DIMAIN,admarket.21cn.com
+DOMAIN,admarket.21cn.com
 DOMAIN,adshows.21cn.com
 IP-CIDR,122.229.8.47/32,no-resolve
 IP-CIDR,122.229.29.89/32,no-resolve
@@ -406,7 +413,7 @@ DOMAIN,t-ads.xiaohongshu.com
 #引用ACL4SSR 规则
 # 163
 DOMAIN-SUFFIX,a.youdao.com
-DOMAIN-SUFFIX,DOMAIN-SUFFIXadgeo.corp.163.com
+DOMAIN-SUFFIX,adgeo.corp.163.com
 DOMAIN-SUFFIX,analytics.126.net
 DOMAIN-SUFFIX,bobo.corp.163.com
 DOMAIN-SUFFIX,c.youdao.com
@@ -830,10 +837,10 @@ DOMAIN-SUFFIX,stat.m.jd.com
 DOMAIN-SUFFIX,du.jd.com
 DOMAIN-SUFFIX,cm.jd.com
 DOMAIN-SUFFIX,jddebug.com
-DOMAIN-KEYWORD,kepler.jd.com
-DOMAIN-KEYWORD,bdsp.x.jd.com
-DOMAIN-KEYWORD,keplerapi.jd.com
-DOMAIN-KEYWORD,mapi.m.jd.com
+DOMAIN-SUFFIX,kepler.jd.com
+DOMAIN-SUFFIX,bdsp.x.jd.com
+DOMAIN-SUFFIX,keplerapi.jd.com
+DOMAIN-SUFFIX,mapi.m.jd.com
 # 屏蔽DNS
 DOMAIN,dns.jd.com
 IP-CIDR,101.124.19.122/32,no-resolve
@@ -1414,8 +1421,7 @@ DOMAIN-SUFFIX,exp.17wo.cn
 DOMAIN-SUFFIX,game.51yund.com
 DOMAIN-SUFFIX,ganjituiguang.ganji.com
 DOMAIN-SUFFIX,grand.ele.me
-DOMAIN-SUFFIX,DOMAINing.miarroba.info
-DOMAIN-SUFFIX,iadsdk.apple.com
+DOMAIN-SUFFIX,hosting.miarroba.info
 DOMAIN-SUFFIX,image.gentags.com
 DOMAIN-SUFFIX,its-dori.tumblr.com
 DOMAIN-SUFFIX,log.outbrain.com
@@ -1423,7 +1429,6 @@ DOMAIN-SUFFIX,m.12306media.com
 DOMAIN-SUFFIX,media.cheshi-img.com
 DOMAIN-SUFFIX,media.cheshi.com
 DOMAIN-SUFFIX,mobile-pubt.ele.me
-DOMAIN-SUFFIX,mobileads.msn.com
 DOMAIN-SUFFIX,n.cosbot.cn
 DOMAIN-SUFFIX,newton-api.ele.me
 DOMAIN-SUFFIX,ozone.10jqka.com.cn

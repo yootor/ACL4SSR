@@ -1,44 +1,10 @@
-# MOSDNS 规则生成时间: 2026-12-16 15:44:01
-# 有效规则统计 - Keyword: 34, Domain: 90710, Full: 88, IP-CIDR: 0
+# MOSDNS 规则生成时间: 2026-12-20 20:54:01
+# 有效规则统计 - Keyword: 0, Domain: 90733, Full: 89, IP-CIDR: 137
 
 # 关键字规则
-keyword:admarvel
-keyword:admaster
-keyword:adsage
-keyword:adsensor
-keyword:adsmogo
-keyword:adsrvmedia
-keyword:adsserving
-keyword:adsystem
-keyword:adwords
-keyword:api.sobot.com
-keyword:applovin
-keyword:appsflyer
-keyword:bds.snssdk.com
-keyword:bdsp.x.jd.com
-keyword:domob
-keyword:duomeng
-keyword:dwtrack
-keyword:guanggao
-keyword:in-page-push
-keyword:kepler.jd.com
-keyword:keplerapi.jd.com
-keyword:mapi.m.jd.com
-keyword:omgmta
-keyword:omgmta.qq.com
-keyword:omgmta1.qq.com
-keyword:omgmtaw
-keyword:omniture
-keyword:p3.pstatp.com
-keyword:partnerad
-keyword:pingfore
-keyword:socdm
-keyword:supersonicads
-keyword:wlmonitor
-keyword:zjtoolbar
+
 
 # 域名规则
-domain:-normal-lq.zijieapi.com
 domain:0.myikas.com
 domain:0.net.easyjet.com
 domain:000491b06a.com
@@ -203,7 +169,6 @@ domain:0sbm.consobaby.co.uk
 domain:0sntp7dnrr.com
 domain:0sywjs4r1x.com
 domain:0tc1bdbgsm.com
-domain:0tfsd2rwwu3xjstb.edge41.testandtarget.omniture.com
 domain:0tkwnl1cw.com
 domain:0u9w05cxo.com
 domain:0v0qj9fnwf.top
@@ -576,7 +541,6 @@ domain:1phyxws373.com
 domain:1pnnywe3rmoz3z1wlw9v5vh.cfd
 domain:1pop.online
 domain:1pqfa71mc.de
-domain:1ps6e7sort397gy9.edge46.testandtarget.omniture.com
 domain:1pt7wq8di.com
 domain:1push.io
 domain:1qggpwzly2i55519nnb1b9r.cfd
@@ -634,7 +598,6 @@ domain:2.haoxue360.com
 domain:2.letvlive.com
 domain:2.wantsext.me
 domain:2.win7china.com
-domain:20.edge46.testandtarget.omniture.com
 domain:2016.bkill.net
 domain:2020broncos.com
 domain:2020mustang.com
@@ -2329,8 +2292,6 @@ domain:9xob25oszs.com
 domain:9yspkomgq.com
 domain:9ywl0cwf7e37m5yi.tapin.gg
 domain:9z6p1shhsh.top
-domain:DOMAIN-SUFFIXadgeo.corp.163.com
-domain:DOMAINing.miarroba.info
 domain:a-ads.com
 domain:a-api.skz.dev
 domain:a-da.invideo.io
@@ -7482,6 +7443,7 @@ domain:adfusion.com
 domain:adfuture.cn
 domain:adfyre.co
 domain:adgebra.co.in
+domain:adgeo.corp.163.com
 domain:adglare.net
 domain:adgoi.com
 domain:adgorithms.com
@@ -7558,6 +7520,8 @@ domain:admaji.com
 domain:admanmedia.com
 domain:admarket.mobi
 domain:admarvel.com
+domain:admaster.com
+domain:admaster.com.cn
 domain:admasters.media
 domain:admax.network
 domain:admaxium.com
@@ -7841,6 +7805,7 @@ domain:ads.ipfighter.com
 domain:ads.kelkoo.com
 domain:ads.lemmatechnologies.com
 domain:ads.linkedin.com
+domain:ads.msn.com
 domain:ads.samsung.com
 domain:ads.saymedia.com
 domain:ads.scored.co
@@ -7862,7 +7827,9 @@ domain:ads.wasu.tv
 domain:ads.yahoo.com
 domain:ads.yeeyi.com
 domain:ads1-adnow.com
+domain:ads1.msn.com
 domain:ads2.hsoub.com
+domain:ads2.msn.com
 domain:ads2.videy.co
 domain:ads2550.bid
 domain:ads2ads.net
@@ -7875,6 +7842,8 @@ domain:ads6-adnow.com
 domain:ads7-adnow.com
 domain:ads8.com
 domain:adsafety.net
+domain:adsage.cn
+domain:adsage.com
 domain:adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net
 domain:adsales.snidigital.com
 domain:adsame.com
@@ -7904,6 +7873,8 @@ domain:adsence.sogou.com
 domain:adsense.html5.qq.com
 domain:adsensecamp.com
 domain:adsensecustomsearchads.com
+domain:adsensor.com
+domain:adsensor.org
 domain:adserv.mobi
 domain:adserve.ph
 domain:adserver.unityads.unity3d.com
@@ -7950,6 +7921,8 @@ domain:adsmg.fanfox.net
 domain:adsmind.gdtimg.com
 domain:adsmind.tc.qq.com
 domain:adsmogo.com
+domain:adsmogo.mobi
+domain:adsmogo.net
 domain:adsmogo.org
 domain:adsnative.com
 domain:adsnid.wagyushop.com
@@ -7973,8 +7946,11 @@ domain:adsquasher.pro
 domain:adsratcarp.com
 domain:adsrv.net
 domain:adsrv.wtf
+domain:adsrvmedia.com
+domain:adsrvmedia.net
 domain:adsrvr.org
 domain:adss.yahoo.com
+domain:adsserving.com
 domain:adstats.tencentmusic.com
 domain:adstean.com
 domain:adsterraserver.com
@@ -7997,6 +7973,7 @@ domain:adsxtits.com
 domain:adsxtits.pro
 domain:adsxyz.com
 domain:adsymptotic.com
+domain:adsystem.com
 domain:adt328.com
 domain:adt545.net
 domain:adt567.net
@@ -8160,6 +8137,8 @@ domain:adwetec.com
 domain:adwhirl.com
 domain:adwmab.card-db.com
 domain:adwo.com
+domain:adwords.com
+domain:adwords.google.com
 domain:adwx6vcj.com
 domain:adx-exchange.toast.com
 domain:adx.fulcrum.com.fj
@@ -10395,6 +10374,7 @@ domain:api.newad.ifeng.com
 domain:api.poll.video.qq.com
 domain:api.ryanyao.design
 domain:api.sae.systems
+domain:api.sobot.com
 domain:api.waptest.taobao.com
 domain:api.wipmania.com
 domain:api168168.com
@@ -10762,7 +10742,6 @@ domain:app.goto.dowjones.com
 domain:app.gozips.com
 domain:app.grabon.in
 domain:app.grapevine.in
-domain:app.green.omniture.com
 domain:app.greenweez.com
 domain:app.griztix.umt.edu
 domain:app.growth.orange-business.com
@@ -11351,6 +11330,7 @@ domain:applog.yiche.com
 domain:applogapi.autohome.com.cn
 domain:applovin.com
 domain:applstr.com
+domain:applvn.com
 domain:apply.bluetrustloans.com
 domain:apply.maxlend.com
 domain:appnvkryvazjj.site
@@ -11392,6 +11372,7 @@ domain:apps.wholefoodsmarket.com
 domain:apps.zingeroo.com
 domain:appsecurezomation.carte-gr.total.fr
 domain:appsflyer.com
+domain:appsflyersdk.com
 domain:appslime.com
 domain:appsyoga.com
 domain:apptest.gotvive.com
@@ -13068,7 +13049,6 @@ domain:banks.adpinfo.com
 domain:banlv.baidu.com
 domain:banmamedia.com
 domain:banner-iframe.com
-domain:banner.appsflyersdk.com
 domain:banner.themediaplanets.com
 domain:bannera.kingsoft-office-service.com
 domain:banneradsday.com
@@ -13443,6 +13423,8 @@ domain:bdplus.baidu.com
 domain:bdqzcj.micuento.com
 domain:bdrrtgdhzqbxk.online
 domain:bdrykffavezxq.website
+domain:bds.snssdk.com
+domain:bdsp.x.jd.com
 domain:bdsynhotmkefy.online
 domain:bdtegylolpdmf.site
 domain:bdtestsendpulse.branch.rocks
@@ -14060,6 +14042,7 @@ domain:bincatracs.com
 domain:binderywainmen.com
 domain:bindirect.click
 domain:binexceptingward.com
+domain:bingads.microsoft.com
 domain:binioudaikers.cyou
 domain:binioumusales.rest
 domain:binocule21c.merriam-webster.com
@@ -23261,6 +23244,7 @@ domain:dominioneastern.com
 domain:domino.flycl.ps
 domain:domipush.com
 domain:domob.cn
+domain:domob.com
 domain:domob.com.cn
 domain:domob.org
 domain:domorewithless.adp.ca
@@ -24158,6 +24142,9 @@ domain:dunkmaterialssurveyed.com
 domain:dunlincaban.com
 domain:dunnitecandleworths.cyou
 domain:duomeng.cn
+domain:duomeng.com
+domain:duomeng.net
+domain:duomeng.org
 domain:duopolyfresher.qpon
 domain:duotypesleeted.com
 domain:dupattarummage.com
@@ -24265,6 +24252,8 @@ domain:dwnxvqyxjdhqu.site
 domain:dwpcfzrjds.com
 domain:dwrlwx.polo-motorrad.de
 domain:dwtpxq.karaca-home.com
+domain:dwtrack.com
+domain:dwtrack.net
 domain:dwuzxuvwlq.winticket.jp
 domain:dwvimvbajxnvc.online
 domain:dwvlfvqxbxovi.website
@@ -29360,7 +29349,6 @@ domain:fpqxuxfwmylfv.space
 domain:fprpdlurhlwde.website
 domain:fprqdwuxgn.com
 domain:fprrpv.icu
-domain:fpssl-monitor-dal.omniture.com
 domain:fpt.inxinternational.com
 domain:fptls.com
 domain:fptls2.com
@@ -29861,7 +29849,6 @@ domain:fuzrct.gutteridge.com
 domain:fuzrxc.aboutyou.nl
 domain:fuztty4b5g.com
 domain:fuzzyletter.pro
-domain:fvalid.appsflyersdk.com
 domain:fvawdzlobdrrv.online
 domain:fvc.alcatel-lucent.com
 domain:fvcwqkkqmuv.com
@@ -31558,7 +31545,6 @@ domain:go-dev.qantaswellbeing.com
 domain:go-elqau.oracle.com
 domain:go-g3t-push.net
 domain:go-marketing.comed.com
-domain:go-mpulse
 domain:go-mpulse.net
 domain:go-response.thermofisher.com
 domain:go-srv.com
@@ -34513,6 +34499,7 @@ domain:hostagegayals.qpon
 domain:hostave.net
 domain:hostave4.net
 domain:hostileconductive.com
+domain:hosting.miarroba.info
 domain:hostingcloud.racing
 domain:hot-mob.com
 domain:hot4k.org
@@ -35772,7 +35759,6 @@ domain:ijwedylvbjgdx.space
 domain:ijysugjcq.com
 domain:ijyyunqcjscfa.website
 domain:ik8f68pffhmbhxc89wg8z.cfd
-domain:ik8uf01fm7neloo9.edge41.testandtarget.omniture.com
 domain:ikaeibrnztebr.site
 domain:ikahnruntx.com
 domain:ikcfbfcsusubx.site
@@ -40602,6 +40588,8 @@ domain:keodqemqhvlbz.website
 domain:keoofp.gulfnews.com
 domain:keoto.xyz
 domain:kep6.destinia.ie
+domain:kepler.jd.com
+domain:keplerapi.jd.com
 domain:kepqkimmiqcjp.space
 domain:keqglr.panvel.com
 domain:ker2clk.com
@@ -44220,6 +44208,10 @@ domain:log.zongheng.com
 domain:log1.17173.com
 domain:log2.cmpassport.com
 domain:log2.sina.cn
+domain:log3-normal-lq.zijieapi.com
+domain:log5-normal-lq.zijieapi.com
+domain:log6-normal-lq.zijieapi.com
+domain:log9-normal-lq.zijieapi.com
 domain:logapi.alza.cz
 domain:logarithm29.top
 domain:logbak.hicloud.com
@@ -45564,6 +45556,7 @@ domain:mapamnni.com
 domain:mapbbqy.com
 domain:mapcawing.com
 domain:maper.info
+domain:mapi.m.jd.com
 domain:mapixl.com
 domain:mapp.biryanibykilo.com
 domain:mapp.ewm.co.uk
@@ -48845,7 +48838,6 @@ domain:metrics.ocrevus.com
 domain:metrics.octanner.com
 domain:metrics.oetker.de
 domain:metrics.olgaintimates.com
-domain:metrics.omniture.com
 domain:metrics.omya.com
 domain:metrics.onecall.com
 domain:metrics.onewegg.com
@@ -49038,8 +49030,6 @@ domain:metrics.similac.com.tr
 domain:metrics.siriusxm.ca
 domain:metrics.siriusxm.com
 domain:metrics.sisal.it
-domain:metrics.sj1.omniture.com
-domain:metrics.sjo.omniture.com
 domain:metrics.skandia.se
 domain:metrics.skipton.co.uk
 domain:metrics.skistar.com
@@ -50239,6 +50229,7 @@ domain:momotaro.walkkumano.com
 domain:momotrk.com
 domain:momrollback.com
 domain:momyjw.jobninja.com
+domain:mon-normal-lq.zijieapi.com
 domain:mon-sg.byteintlapi.com
 domain:mon.domdog.io
 domain:mon.ingservices.nl
@@ -50651,6 +50642,7 @@ domain:mspurksuduwog.online
 domain:msr.p-antiaging.com
 domain:msrewktnboypl.site
 domain:msrvt.net
+domain:mssdk-normal-lq.zijieapi.com
 domain:mssp.baidu.com
 domain:mssuzyhqlqjwj.site
 domain:mstat.mos.ru
@@ -53582,9 +53574,6 @@ domain:offendedhush.com
 domain:offensivefountainrabbit.com
 domain:offer.coface.com
 domain:offer.lyreco.com
-domain:offer.omniture.com
-domain:offer.sj1.omniture.com
-domain:offer.sjo.omniture.com
 domain:offer.slgnt.eu
 domain:offerdanced.com
 domain:offergate-games-download1.com
@@ -54058,6 +54047,9 @@ domain:omg2.com
 domain:omgcoool.com
 domain:omgcreative.actonservice.com
 domain:omgheasnyvnob.site
+domain:omgmta.qq.com
+domain:omgmta1.qq.com
+domain:omgmtaw.qq.com
 domain:omgpm.com
 domain:omgt3.com
 domain:omgt4.com
@@ -54161,6 +54153,7 @@ domain:omniture-ssl.walmart.com
 domain:omniture.affarsliv.com
 domain:omniture.chip.de
 domain:omniture.chip.eu
+domain:omniture.com
 domain:omniture.corel.com
 domain:omniture.direct.asda.com
 domain:omniture.groceries-qa.asda.com
@@ -54328,7 +54321,6 @@ domain:onedragon.win
 domain:onefoldonefoldmotorcycle.com
 domain:oneismkentle.cyou
 domain:onelink.taptalk.io
-domain:onelinksmartscript.appsflyersdk.com
 domain:onem.marketing.onemarketinguxp.com
 domain:onenet.gakujutsu.com
 domain:oneotheacon.cc
@@ -55454,6 +55446,7 @@ domain:p2muoczf5.com
 domain:p2r25bl4vlylij.rest
 domain:p2wdb.com
 domain:p2yn.com
+domain:p3.pstatp.com
 domain:p3bqgc0pi.com
 domain:p3lj34e33yz6ug5z.rest
 domain:p3p.yahoo.com
@@ -56753,6 +56746,7 @@ domain:ping.resoluteoil.com
 domain:pingback.giphy.com
 domain:pingback.issuu.com
 domain:pingdom.net
+domain:pingfore.qq.com
 domain:pingjs.qq.com
 domain:pingma.qq.com
 domain:pingo.staticmoly.me
@@ -60380,6 +60374,7 @@ domain:radiodarn.com
 domain:radiometer.actonservice.com
 domain:radiusfellowship.com
 domain:radiusmarketing.com
+domain:rads.msn.com
 domain:raecvksiazbwe.website
 domain:raegkyil.com
 domain:raejvjtrqqchp.space
@@ -62162,7 +62157,6 @@ domain:rollserver.xyz
 domain:rolltrk9.com
 domain:rollwayinduces.cyou
 domain:rolmjfexvtuxd.space
-domain:rolt7it2lhml5rxa.edge41.testandtarget.omniture.com
 domain:romance-net.com
 domain:romancedaters.com
 domain:romancefever.com
@@ -68204,7 +68198,6 @@ domain:smetrics.ok.dk
 domain:smetrics.okcashbag.com
 domain:smetrics.oliverpeoples.com
 domain:smetrics.omdia.com
-domain:smetrics.omniture.com
 domain:smetrics.ondacero.es
 domain:smetrics.oneamerica.com
 domain:smetrics.onetrust.com
@@ -73102,6 +73095,7 @@ domain:superqualitylink.com
 domain:superrgood.com
 domain:supersedeforbes.com
 domain:supersonic.com
+domain:supersonicads.com
 domain:superstats.observepoint.com
 domain:superstitionscarecrowunbelievable.com
 domain:superstitionstrainconvincing.com
@@ -76121,6 +76115,7 @@ domain:tmzkbuxhskrpg.site
 domain:tmzolnqjbccfg.site
 domain:tnc3-aliec2.zijieapi.com
 domain:tnc3-alisc1.zijieapi.com
+domain:tnc3-normal-lq.zijieapi.com
 domain:tncid.app
 domain:tncpzu.marelbo.com
 domain:tncycnhulwray.website
@@ -80608,7 +80603,6 @@ domain:ukeiae.com
 domain:ukeovxygndoxt.site
 domain:ukfpskmeqogkb.space
 domain:ukfwjydinedgt.space
-domain:ukg6sq48dy4zd6gn.edge41.testandtarget.omniture.com
 domain:ukgfsqh.com
 domain:ukgfxw.satofull.jp
 domain:ukgm0qily.com
@@ -82540,7 +82534,6 @@ domain:vdmipaykpenkw.website
 domain:vdmlaukvbhruc.space
 domain:vdmrsubdqloit.site
 domain:vdmvyu.falk.de
-domain:vdmwntw1of9t8xgd.edge41.testandtarget.omniture.com
 domain:vdnh.cn
 domain:vdopia.com
 domain:vdqdcjwecjcqy.store
@@ -83931,7 +83924,6 @@ domain:w9g7dlhw3kaank.www.eldorado.gg
 domain:w9kcl4q8umguc4.cfd
 domain:w9p70nort.com
 domain:wa.and.co.uk
-domain:wa.appsflyersdk.com
 domain:wa.baltimoreravens.com
 domain:wa.bol.com
 domain:wa.castorama.fr
@@ -84650,7 +84642,6 @@ domain:webpushcloud.info
 domain:webpushstat-sgp.engagelab.com
 domain:webpushstat.api.engagelab.cc
 domain:webs.hammacher.com
-domain:websdk.appsflyersdk.com
 domain:websdkmetrics.blackrock.com
 domain:webseeds.com
 domain:webservices.websitepros.com
@@ -89958,7 +89949,6 @@ domain:ziramchaetae.cyou
 domain:zirducwpedro.in
 domain:zirxajjgiolaj.online
 domain:zisdqzcpzgarq.space
-domain:zisr3w3i2csfa76m.edge41.testandtarget.omniture.com
 domain:zisu.cn.com
 domain:zitdither.com
 domain:zither89.com
@@ -90759,6 +90749,7 @@ full:adcdn.tencentmusic.com
 full:adcdn6.tencentmusic.com
 full:adclick.tencentmusic.com
 full:adexpo.tencentmusic.com
+full:admarket.21cn.com
 full:ads-img-qc.xhscdn.com
 full:ads-video-al.xhscdn.com
 full:ads-video-qc.xhscdn.com
@@ -90838,3 +90829,142 @@ full:wxsmsdy.video.qq.com
 full:wxsnsdy.wxs.qq.com
 full:wxsnsdythumb.wxs.qq.com
 full:ynuf.aliapp.org
+
+# IP-CIDR 规则
+0.0.0.1/32
+101.124.19.122/32
+109.123.233.251/32
+117.177.248.17/32
+117.177.248.41/32
+118.89.204.198/32
+120.240.95.37/32
+122.229.29.89/32
+122.229.8.47/32
+141.98.82.232/32
+154.7.80.158/32
+157.90.183.248/32
+162.252.214.4/32
+167.206.10.148/32
+167.71.252.38/32
+167.99.31.227/32
+172.255.103.118/32
+172.255.6.135/32
+172.255.6.137/32
+172.255.6.139/32
+172.255.6.140/32
+172.255.6.150/32
+172.255.6.152/32
+172.255.6.199/32
+172.255.6.2/32
+172.255.6.217/32
+172.255.6.228/32
+172.255.6.248/32
+172.255.6.252/32
+172.255.6.254/32
+172.255.6.59/32
+185.149.120.173/32
+185.193.38.148/32
+188.42.84.110/32
+188.42.84.137/32
+188.42.84.159/32
+188.42.84.160/32
+188.42.84.162/32
+188.42.84.21/32
+188.42.84.23/32
+194.26.232.61/32
+194.59.220.161/32
+203.195.121.0/32
+203.195.121.1/32
+203.195.121.103/32
+203.195.121.11/32
+203.195.121.119/32
+203.195.121.134/32
+203.195.121.184/32
+203.195.121.195/32
+203.195.121.209/32
+203.195.121.217/32
+203.195.121.219/32
+203.195.121.224/32
+203.195.121.229/32
+203.195.121.24/32
+203.195.121.28/32
+203.195.121.29/32
+203.195.121.34/32
+203.195.121.36/32
+203.195.121.40/32
+203.195.121.46/32
+203.195.121.70/32
+203.195.121.72/32
+203.195.121.73/32
+203.195.121.74/32
+205.209.138.102/32
+212.117.186.252/32
+223.87.176.139/32
+223.87.176.176/32
+223.87.177.180/32
+223.87.177.182/32
+223.87.177.184/32
+223.87.177.43/32
+223.87.177.47/32
+223.87.177.80/32
+223.87.182.101/32
+223.87.182.102/32
+223.87.182.11/32
+223.87.182.52/32
+23.109.121.125/32
+23.109.121.254/32
+23.109.150.208/32
+23.109.150.253/32
+23.109.170.19/32
+23.109.170.212/32
+23.109.170.228/32
+23.109.170.241/32
+23.109.170.255/32
+23.109.170.60/32
+23.109.248.125/32
+23.109.248.129/32
+23.109.248.130/32
+23.109.248.135/32
+23.109.248.139/32
+23.109.248.14/32
+23.109.248.149/32
+23.109.248.174/32
+23.109.248.183/32
+23.109.248.20/32
+23.109.248.229/32
+23.109.248.247/32
+23.109.248.29/32
+23.109.87.123/32
+23.195.91.195/32
+23.231.151.252/32
+23.83.67.164/32
+34.102.137.201/32
+34.215.155.61/32
+35.194.26.233/32
+35.227.234.222/32
+35.232.188.118/32
+35.239.57.233/32
+37.1.209.213/32
+37.1.213.100/32
+44.228.85.26/32
+45.32.105.134/32
+5.61.55.143/32
+51.77.227.100/32
+51.77.227.101/32
+51.77.227.102/32
+51.77.227.103/32
+51.77.227.96/32
+51.77.227.97/32
+51.77.227.98/32
+51.77.227.99/32
+51.89.187.136/32
+51.89.187.137/32
+51.89.187.138/32
+51.89.187.139/32
+51.89.187.140/32
+51.89.187.141/32
+51.89.187.142/32
+51.89.187.143/32
+60.190.139.164/32
+77.162.125.199/32
+88.42.84.136/32

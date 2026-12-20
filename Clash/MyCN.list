@@ -49,7 +49,7 @@ DOMAIN-SUFFIX,msftncsi.com
 #增加自定义部分,BT下载
 # bt
 DOMAIN-SUFFIX,smtp
-DOMAIN-KEYWORD,aria2
+DOMAIN-SUFFIX,aria2
 
 # XunLei
 DOMAIN-SUFFIX,00cdn.com

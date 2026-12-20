@@ -1,5 +1,5 @@
 #去重后的规则, 来源: https://github.com/ACL4SSR/ACL4SSR
-# 生成时间: 2026-12-16 15:44:01
+# 生成时间: 2026-12-20 20:54:01
 
 #MyList
 DOMAIN-SUFFIX,yootor.com
@@ -12,7 +12,10 @@ DOMAIN-SUFFIX,hkt.com
 DOMAIN-SUFFIX,tags.tiqcdn.com
 
 #Hardware
-DOMAIN-KEYWORD,murata
+DOMAIN-SUFFIX,murata.com
+DOMAIN-SUFFIX,murata.co.jp
+DOMAIN-SUFFIX,murata.com.cn
+DOMAIN-SUFFIX,murata-ps.com
 DOMAIN-SUFFIX,tdk.com
 DOMAIN-SUFFIX,deepl.com
 

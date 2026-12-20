@@ -1,12 +1,33 @@
 #去重后的规则, 来源: https://github.com/ACL4SSR/ACL4SSR
-# 生成时间: 2026-12-16 15:44:01
+# 生成时间: 2026-12-20 20:54:01
 
 # Microsoft Services
 # optimized from https://gist.github.com/TTTPOB/ce93fb3b04ba2f21880b09427442d831
 # source: https://docs.microsoft.com/en-us/office365/enterprise/urls-and-ip-address-ranges
 
-DOMAIN-KEYWORD,1drv
-DOMAIN-KEYWORD,microsoft
+DOMAIN-SUFFIX,1drv.com
+DOMAIN-SUFFIX,1drv.ms
+DOMAIN-SUFFIX,microsoft
+DOMAIN-SUFFIX,microsoft.com
+DOMAIN-SUFFIX,microsoft.cn
+DOMAIN-SUFFIX,microsoft.net
+DOMAIN-SUFFIX,microsoft.org
+DOMAIN-SUFFIX,microsoft365.com
+DOMAIN-SUFFIX,microsoftapp.net
+DOMAIN-SUFFIX,microsoftazuread-sso.com
+DOMAIN-SUFFIX,microsoftedgeinsider.com
+DOMAIN-SUFFIX,microsoftmetrics.com
+DOMAIN-SUFFIX,microsoftnews.com
+DOMAIN-SUFFIX,microsoftonline.com
+DOMAIN-SUFFIX,microsoftonline-p.com
+DOMAIN-SUFFIX,microsoftonline-p.net
+DOMAIN-SUFFIX,microsoftresearch.com
+DOMAIN-SUFFIX,microsoftstore.com
+DOMAIN-SUFFIX,microsoftstore.com.cn
+DOMAIN-SUFFIX,microsoftsurface.com
+DOMAIN-SUFFIX,microsoftteams.com
+DOMAIN-SUFFIX,microsofttranslator.com
+DOMAIN-SUFFIX,microsoftusercontent.com
 DOMAIN-SUFFIX,aadrm.com
 DOMAIN-SUFFIX,acompli.com
 DOMAIN-SUFFIX,acompli.net
@@ -83,13 +104,17 @@ DOMAIN-SUFFIX,windowsupdate.com
 DOMAIN-SUFFIX,wunderlist.com
 DOMAIN-SUFFIX,yammer.com
 DOMAIN-SUFFIX,yammerusercontent.com
-DOMAIN-SUFFIX,copilot.cloud.microsoft
 DOMAIN-SUFFIX,in.appcenter.ms
-DOMAIN-SUFFIX,copilot.microsoft.com
 
 # 内容：Github
 # 数量：6条
-DOMAIN-KEYWORD,github
+DOMAIN-SUFFIX,github.dev
+DOMAIN-SUFFIX,github.community
+DOMAIN-SUFFIX,githubhackathon.com
+DOMAIN-SUFFIX,githubnext.com
+DOMAIN-SUFFIX,githubpreview.dev
+DOMAIN-SUFFIX,githubstatus.com
+DOMAIN-SUFFIX,githubuniverse.com
 DOMAIN-SUFFIX,github.com
 DOMAIN-SUFFIX,github.io
 DOMAIN-SUFFIX,githubapp.com
@@ -101,8 +126,12 @@ DOMAIN-SUFFIX,github.blog
 #19条
 PROCESS-NAME,OneDrive
 PROCESS-NAME,OneDriveUpdater
-DOMAIN-KEYWORD,onedrive
-DOMAIN-KEYWORD,skydrive
+DOMAIN-SUFFIX,onedrive.co
+DOMAIN-SUFFIX,onedrive.co.uk
+DOMAIN-SUFFIX,onedrive.eu
+DOMAIN-SUFFIX,onedrive.net
+DOMAIN-SUFFIX,onedrive.org
+DOMAIN-SUFFIX,skydrive.com
 DOMAIN-SUFFIX,livefilestore.com
 DOMAIN-SUFFIX,microsoftpersonalcontent.com
 DOMAIN-SUFFIX,onedrive.com

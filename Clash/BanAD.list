@@ -1,30 +1,43 @@
 
 # 本碎片只包含常见广告关键字、广告联盟。无副作用，放心使用
 
-# 广告关键词
-DOMAIN-KEYWORD,admarvel
-DOMAIN-KEYWORD,admaster
-DOMAIN-KEYWORD,adsage
-DOMAIN-KEYWORD,adsensor
-DOMAIN-KEYWORD,adsmogo
-DOMAIN-KEYWORD,adsrvmedia
-DOMAIN-KEYWORD,adsserving
-DOMAIN-KEYWORD,adsystem
-DOMAIN-KEYWORD,adwords
-DOMAIN-KEYWORD,applovin
-DOMAIN-KEYWORD,appsflyer
-DOMAIN-KEYWORD,domob
-DOMAIN-KEYWORD,duomeng
-DOMAIN-KEYWORD,dwtrack
-DOMAIN-KEYWORD,guanggao
-DOMAIN-KEYWORD,omgmta
-DOMAIN-KEYWORD,omniture
-DOMAIN-KEYWORD,partnerad
-DOMAIN-KEYWORD,pingfore
-DOMAIN-KEYWORD,socdm
-DOMAIN-KEYWORD,supersonicads
-DOMAIN-KEYWORD,wlmonitor
-DOMAIN-KEYWORD,zjtoolbar
+# 原广告关键词（已转换为 DOMAIN-SUFFIX，其余如 admarvel/adsmogo/amazon-adsystem/appsflyer/domob/duomeng 已由下文覆盖）
+DOMAIN-SUFFIX,admaster.com.cn
+DOMAIN-SUFFIX,admaster.com
+DOMAIN-SUFFIX,adsage.com
+DOMAIN-SUFFIX,adsage.cn
+DOMAIN-SUFFIX,adsensor.org
+DOMAIN-SUFFIX,adsensor.com
+DOMAIN-SUFFIX,adsmogo.net
+DOMAIN-SUFFIX,adsmogo.mobi
+DOMAIN-SUFFIX,adsrvmedia.net
+DOMAIN-SUFFIX,adsrvmedia.com
+DOMAIN-SUFFIX,googleadsserving.cn
+DOMAIN-SUFFIX,adsserving.com
+DOMAIN-SUFFIX,adsystem.com
+DOMAIN-SUFFIX,adwords.google.com
+DOMAIN-SUFFIX,adwords.com
+DOMAIN-SUFFIX,applovin.com
+DOMAIN-SUFFIX,applvn.com
+DOMAIN-SUFFIX,appsflyersdk.com
+DOMAIN-SUFFIX,domob.com
+DOMAIN-SUFFIX,duomeng.com
+DOMAIN-SUFFIX,duomeng.net
+DOMAIN-SUFFIX,duomeng.org
+DOMAIN-SUFFIX,dwtrack.com
+DOMAIN-SUFFIX,dwtrack.net
+# DOMAIN-KEYWORD,guanggao  # 通用子串关键词，无法转换为 DOMAIN-SUFFIX
+DOMAIN-SUFFIX,omgmta.qq.com
+DOMAIN-SUFFIX,omgmta1.qq.com
+DOMAIN-SUFFIX,omgmtaw.qq.com
+DOMAIN-SUFFIX,omniture.com
+DOMAIN-SUFFIX,partnerad.l.doubleclick.net
+DOMAIN-SUFFIX,partnerads.ysm.yahoo.com
+DOMAIN-SUFFIX,pingfore.qq.com
+DOMAIN-SUFFIX,socdm.com
+DOMAIN-SUFFIX,supersonicads.com
+# DOMAIN-KEYWORD,wlmonitor  # 通用子串关键词，无法转换为 DOMAIN-SUFFIX
+# DOMAIN-KEYWORD,zjtoolbar  # 通用子串关键词，无法转换为 DOMAIN-SUFFIX
 
 # 广告联盟-国内****************
 DOMAIN-SUFFIX,09mk.cn
@@ -197,7 +210,6 @@ DOMAIN-SUFFIX,gentags.net
 DOMAIN-SUFFIX,gepush.com
 DOMAIN-SUFFIX,getui.com
 DOMAIN-SUFFIX,glispa.com
-DOMAIN-SUFFIX,go-mpulse
 DOMAIN-SUFFIX,go-mpulse.net
 DOMAIN-SUFFIX,godloveme.cn
 DOMAIN-SUFFIX,gridsum.com
