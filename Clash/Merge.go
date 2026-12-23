@@ -390,7 +390,7 @@ func buildGlobalAdBlock(inputFiles []string, rulesDir, mrsDir string) error {
 
 	var clashAdRules []string
 	var activeRules []RuleLine
-	var mosdnsKeyword, mosdnsDomain, mosdnsFull, mosdnsIp []string
+	var mosdnsKeyword, mosdnsDomain, mosdnsFull []string
 	uniqueOutput := make(map[string]bool)
 
 	for _, rl := range allLines {
@@ -426,30 +426,14 @@ func buildGlobalAdBlock(inputFiles []string, rulesDir, mrsDir string) error {
 		activeRules = append(activeRules, rl)
 		clashAdRules = append(clashAdRules, rl.Raw)
 
-		var mosdnsStr string
-		isIp := false
+		// MOSDNS 不支持 IP 规则，仅保留域名类规则
 		switch rl.RuleType {
 		case "DOMAIN":
-			mosdnsStr = "full:" + rl.Value
+			mosdnsFull = append(mosdnsFull, "full:"+rl.Value)
 		case "DOMAIN-SUFFIX":
-			mosdnsStr = "domain:" + rl.Value
+			mosdnsDomain = append(mosdnsDomain, "domain:"+rl.Value)
 		case "KEYWORD", "DOMAIN-KEYWORD":
-			mosdnsStr = "keyword:" + rl.Value
-		case "IP-CIDR", "IP-CIDR6":
-			mosdnsStr = rl.Value
-			isIp = true
-		}
-
-		if mosdnsStr != "" {
-			if isIp {
-				mosdnsIp = append(mosdnsIp, mosdnsStr)
-			} else if rl.RuleType == "DOMAIN" {
-				mosdnsFull = append(mosdnsFull, mosdnsStr)
-			} else if rl.RuleType == "DOMAIN-SUFFIX" {
-				mosdnsDomain = append(mosdnsDomain, mosdnsStr)
-			} else {
-				mosdnsKeyword = append(mosdnsKeyword, mosdnsStr)
-			}
+			mosdnsKeyword = append(mosdnsKeyword, "keyword:"+rl.Value)
 		}
 	}
 
@@ -465,21 +449,16 @@ func buildGlobalAdBlock(inputFiles []string, rulesDir, mrsDir string) error {
 	sort.Strings(mosdnsKeyword)
 	sort.Strings(mosdnsDomain)
 	sort.Strings(mosdnsFull)
-	sort.Strings(mosdnsIp)
 
 	mosdnsOutPath := filepath.Join(rulesDir, "mosdns_rules.txt")
 	mosdnsFile, _ := os.Create(mosdnsOutPath)
 	mw := bufio.NewWriter(mosdnsFile)
-	fmt.Fprintf(mw, "# MOSDNS 规则生成时间: %s\n# 有效规则统计 - Keyword: %d, Domain: %d, Full: %d, IP-CIDR: %d\n\n",
+	fmt.Fprintf(mw, "# MOSDNS 规则生成时间: %s\n# 有效规则统计 - Keyword: %d, Domain: %d, Full: %d\n\n",
 		time.Now().Format("2006-01-02 15:04:05"),
-		len(mosdnsKeyword), len(mosdnsDomain), len(mosdnsFull), len(mosdnsIp))
+		len(mosdnsKeyword), len(mosdnsDomain), len(mosdnsFull))
 
 	fmt.Fprintf(mw, "# 关键字规则\n%s\n\n# 域名规则\n%s\n\n# 全匹配\n%s\n",
 		strings.Join(mosdnsKeyword, "\n"), strings.Join(mosdnsDomain, "\n"), strings.Join(mosdnsFull, "\n"))
-
-	if len(mosdnsIp) > 0 {
-		fmt.Fprintf(mw, "\n# IP-CIDR 规则\n%s\n", strings.Join(mosdnsIp, "\n"))
-	}
 	mw.Flush()
 	mosdnsFile.Close()
 	fmt.Printf("  ✅ [%s] 已生成\n", mosdnsOutPath)
