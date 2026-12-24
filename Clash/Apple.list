@@ -10,17 +10,15 @@ DOMAIN-SUFFIX,apple.com.cn
 DOMAIN-SUFFIX,apple.news
 DOMAIN-SUFFIX,appstore.com
 DOMAIN-SUFFIX,cdn-apple.com
-DOMAIN-SUFFIX,crashlytics.com
 DOMAIN-SUFFIX,icloud-content.com
 DOMAIN-SUFFIX,icloud.com
 DOMAIN-SUFFIX,icloud.com.cn
 DOMAIN-SUFFIX,itunes.com
 DOMAIN-SUFFIX,me.com
-DOMAIN-SUFFIX,apple
-#DOMAIN-SUFFIX,mzstatic.com
+DOMAIN-SUFFIX,mzstatic.com
 
 #自定义添加
-DOMAIN-SUFFIX,networking.apple
+DOMAIN-SUFFIX,apple
 DOMAIN-SUFFIX,entrust.net
 DOMAIN-SUFFIX,digicert.cn
 DOMAIN-SUFFIX,digicert.com
