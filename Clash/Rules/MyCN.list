@@ -1,8 +1,5 @@
 #去重后的规则, 来源: https://github.com/ACL4SSR/ACL4SSR
-# 生成时间: 2026-12-23 11:49:56
-
-# ACL4SSR标志 如没有，代表不是用ACL4SSR规则
-#LocalAreaNetwork.list合并MyCN
+# 生成时间: 2026-12-25 18:22:25
 
 # 本地/局域网地址
 # DOMAIN-SUFFIX,ip6-localhost
@@ -32,9 +29,9 @@ DOMAIN-SUFFIX,nwtop.com
 DOMAIN,time.windows.com
 IP-CIDR,20.189.79.72/32,no-resolve
 DOMAIN,cn.pool.ntp.org
-
-#Tecent IP SG
-IP-CIDR,43.156.0.0/18,no-resolve
+#Windows network
+DOMAIN-SUFFIX,msftconnecttest.com
+DOMAIN-SUFFIX,msftncsi.com
 
 #DNS 服务器AliDNS&DNSPOD
 IP-CIDR,223.5.5.5/32,no-resolve
@@ -44,10 +41,6 @@ IP-CIDR,1.12.12.12/32,no-resolve
 IP-CIDR,119.29.29.29/32,no-resolve
 DOMAIN-SUFFIX,alidns.com
 DOMAIN-SUFFIX,doh.pub
-
-#Windows network
-DOMAIN-SUFFIX,msftconnecttest.com
-DOMAIN-SUFFIX,msftncsi.com
 
 #增加自定义部分,BT下载
 # bt

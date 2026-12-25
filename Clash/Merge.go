@@ -626,7 +626,6 @@ func main() {
 		"./ProxyGFW.list",
 		"./Apple.list",
 		"./ChinaDomain.list",
-		"./BlockiOSUpdate.list",
 	}
 	processSingleFiles(singleProcessFiles, "./Rules", "./Mrs")
 

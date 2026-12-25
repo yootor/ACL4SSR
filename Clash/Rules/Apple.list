@@ -1,7 +1,6 @@
 #去重后的规则, 来源: https://github.com/ACL4SSR/ACL4SSR
-# 生成时间: 2026-12-23 11:49:56
+# 生成时间: 2026-12-25 18:22:25
 
-# Apple 兜底配置，Apple Music放在Media中了
 # 一般国内Apple肯定正常,不需要开代理
 DOMAIN-SUFFIX,aaplimg.com
 DOMAIN-SUFFIX,apple-cloudkit.com
@@ -13,20 +12,19 @@ DOMAIN-SUFFIX,apple.com.cn
 DOMAIN-SUFFIX,apple.news
 DOMAIN-SUFFIX,appstore.com
 DOMAIN-SUFFIX,cdn-apple.com
-DOMAIN-SUFFIX,crashlytics.com
 DOMAIN-SUFFIX,icloud-content.com
 DOMAIN-SUFFIX,icloud.com
 DOMAIN-SUFFIX,icloud.com.cn
 DOMAIN-SUFFIX,itunes.com
 DOMAIN-SUFFIX,me.com
-#DOMAIN-SUFFIX,mzstatic.com
+DOMAIN-SUFFIX,mzstatic.com
 
 #自定义添加
-DOMAIN-SUFFIX,networking.apple
+DOMAIN-SUFFIX,apple
 DOMAIN-SUFFIX,entrust.net
 DOMAIN-SUFFIX,digicert.cn
 DOMAIN-SUFFIX,digicert.com
-#IP-CIDR,17.0.0.0/8,no-resolve
+IP-CIDR,17.0.0.0/8,no-resolve
 IP-CIDR,63.92.224.0/19,no-resolve
 IP-CIDR,65.199.22.0/23,no-resolve
 IP-CIDR,139.178.128.0/18,no-resolve
