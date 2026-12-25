@@ -1,0 +1,56 @@
+name: Build Rules and MRS
+
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - 'Clash/*.list'
+      - 'Clash/Merge.go'
+      - 'Clash/go.mod'
+      - 'Clash/go.sum'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-rules-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    if: github.event_name == 'workflow_dispatch' || github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Shanghai
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: Clash/go.mod
+          cache: true
+          cache-dependency-path: Clash/go.sum
+
+      - name: Run Merge.go
+        working-directory: Clash
+        run: go run Merge.go
+
+      - name: Commit and push generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add Clash/Rules Clash/Mrs
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+
+          git commit -m "chore: auto-generate Rules and MRS [skip ci]"
+          git push
+          

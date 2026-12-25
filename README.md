@@ -65,6 +65,16 @@
 
 
 
+## 自动构建规则（GitHub Actions）
+
+仓库已配置 GitHub Actions 工作流（`.github/workflows/build-rules.yml`）：
+
+- 向 `master` 分支推送更新并涉及 `Clash/*.list`、`Clash/Merge.go`、`Clash/go.mod` 或 `Clash/go.sum` 时，会自动在云端执行 `go run Merge.go`，并将生成的 `Clash/Rules/` 和 `Clash/Mrs/` 提交回仓库；也可以在 GitHub 的 **Actions** 页面手动触发运行。
+- 如果某次你在本地已经跑过 `Merge.go` 并一起提交了，想跳过云端重复运行，在 commit message 里加上 `[skip ci]` 即可。
+- 云端 Actions 自动提交后，下次在本地推送更新前请先执行 `git pull` 同步最新提交。
+
+
+
 # 注：
 * 参照lhie1大神的surge规则改编，致谢!! https://github.com/lhie1/Surge
 * 参照ACL4SSR大神的规则改编，致谢!!  https://github.com/ACL4SSR/ACL4SSR
