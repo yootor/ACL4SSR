@@ -1,5 +1,5 @@
 #去重后的规则, 来源: https://github.com/ACL4SSR/ACL4SSR
-# 生成时间: 2026-12-25 19:04:46
+# 生成时间: 2026-12-26 14:33:48
 
 # YouTube
 DOMAIN-SUFFIX,youtube
@@ -26,6 +26,7 @@ DOMAIN-SUFFIX,xn--ngstr-lra8j.com
 DOMAIN-SUFFIX,gstatic.com
 
 #Gemini
+DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
 DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.com
@@ -117,10 +118,11 @@ IP-CIDR,120.253.253.226/32,no-resolve
 IP-CIDR,120.253.255.162/32,no-resolve
 IP-CIDR,120.253.255.34/32,no-resolve
 IP-CIDR,120.253.255.98/32,no-resolve
-IP-CIDR,142.250.4.188/32,no-resolve
-IP-CIDR,142.250.10.188/32,no-resolve
-IP-CIDR,142.250.31.188/32,no-resolve
-IP-CIDR,142.250.96.188/32,no-resolve
+IP-CIDR,142.250.0.0/15,no-resolve
+# IP-CIDR,142.250.4.188/32,no-resolve  # [IP网段冗余] 已被本文件内 IP-CIDR,142.250.0.0/15 包含
+# IP-CIDR,142.250.10.188/32,no-resolve  # [IP网段冗余] 已被本文件内 IP-CIDR,142.250.0.0/15 包含
+# IP-CIDR,142.250.31.188/32,no-resolve  # [IP网段冗余] 已被本文件内 IP-CIDR,142.250.0.0/15 包含
+# IP-CIDR,142.250.96.188/32,no-resolve  # [IP网段冗余] 已被本文件内 IP-CIDR,142.250.0.0/15 包含
 IP-CIDR,172.217.194.188/32,no-resolve
 IP-CIDR,172.217.218.188/32,no-resolve
 IP-CIDR,172.217.219.188/32,no-resolve
