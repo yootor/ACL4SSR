@@ -23,6 +23,7 @@ DOMAIN-SUFFIX,xn--ngstr-lra8j.com
 DOMAIN-SUFFIX,gstatic.com
 
 #Gemini
+DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
 DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.com
@@ -114,6 +115,7 @@ IP-CIDR,120.253.253.226/32,no-resolve
 IP-CIDR,120.253.255.162/32,no-resolve
 IP-CIDR,120.253.255.34/32,no-resolve
 IP-CIDR,120.253.255.98/32,no-resolve
+IP-CIDR,142.250.0.0/15,no-resolve
 IP-CIDR,142.250.4.188/32,no-resolve
 IP-CIDR,142.250.10.188/32,no-resolve
 IP-CIDR,142.250.31.188/32,no-resolve
